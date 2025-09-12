@@ -1,0 +1,76 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "ascadcdac",
+      "description": "dcadcadc",
+      "prerequisite": "Q1",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "dacadcdac",
+      "taskTitle": "dacadcdac",
+      "desc": "dacadcdac",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "collect-info",
+      "accept": "adcdacdacdacadcda",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "",
+      "saveValidatedData": true,
+      "savedDataName": "collected_info"
+    },
+    "T2": {
+      "type": "multiple-choice",
+      "title": "New Task 2cadscadcdacdc",
+      "taskTitle": "New Task 2cadscadcdacdc",
+      "desc": "New Task 2cadscadcdacdc",
+      "points": 100,
+      "xp": 0,
+      "accept": "",
+      "success": "adccdacad",
+      "error": "cadcadcad",
+      "answer": "C",
+      "correctAnswer": "C",
+      "question": "cadcad",
+      "options": [
+        {
+          "label": "A",
+          "value": "cdac"
+        },
+        {
+          "label": "B",
+          "value": "dacadcad"
+        },
+        {
+          "label": "C",
+          "value": "cadcdacdacad"
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    }
+  }
+}

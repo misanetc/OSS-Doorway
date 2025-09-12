@@ -1,0 +1,114 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q0": {
+    "metadata": {
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "prerequisite": null,
+      "type": "fixed"
+    }
+  },
+  "68716309853005bc3149d833": {
+    "metadata": {
+      "title": "Undertsnad our labGet to know the lab members",
+      "description": "",
+      "prerequisite": {
+        "questId": "Q0",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q0: Introduction to Open Source first",
+        "minScore": 0,
+        "_id": "6876b9ac815c214e01e33688"
+      },
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "Who is not a student at rESHAPE",
+      "points": 100,
+      "xp": 100,
+      "type": "multiple-choice",
+      "correctAnswer": "d",
+      "options": [
+        "Pedor",
+        "Pwawan",
+        "Jacon",
+        "Kevinnn"
+      ],
+      "answer": "d"
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Q2: Forking and Contributing to Repositories",
+      "description": "Default description for Q2: Forking and Contributing to Repositories",
+      "prerequisite": {
+        "questId": "68716309853005bc3149d833",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Undertsnad our labGet to know the lab members first",
+        "minScore": 0,
+        "_id": "6876b9ac815c214e01e3368a"
+      },
+      "type": "fixed"
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "Q3",
+      "description": "Default description for Q3",
+      "prerequisite": {
+        "questId": "Q2",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q2: Forking and Contributing to Repositories first",
+        "minScore": 0,
+        "_id": "6876b9ac815c214e01e3368c"
+      },
+      "type": "fixed"
+    }
+  },
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Default description for Q1: Understanding OSS Projects and GitHub Basics",
+      "prerequisite": {
+        "questId": "Q3",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q3 first",
+        "minScore": 0,
+        "_id": "6876b9ac815c214e01e3368e"
+      },
+      "type": "fixed"
+    }
+  },
+  "68715aa0853005bc3149d5ee": {
+    "metadata": {
+      "title": "Uundertand our lab",
+      "description": "",
+      "prerequisite": {
+        "questId": "Q1",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q1: Understanding OSS Projects and GitHub Basics first",
+        "minScore": 0,
+        "_id": "6876b9ac815c214e01e33690"
+      },
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "get to know us",
+      "points": 100,
+      "xp": 100,
+      "type": "multiple-choice",
+      "correctAnswer": "a",
+      "options": [
+        "pAWAN",
+        "Pedro",
+        "Jacob",
+        "kevin"
+      ],
+      "answer": "a"
+    }
+  }
+}

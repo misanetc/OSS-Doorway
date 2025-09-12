@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "groupId": "group_1751871640259_4gkc7m15j",
+    "generatedAt": "2025-07-07T07:00:40.259Z",
+    "source": "custom_sequence",
+    "totalQuests": 2,
+    "hasDynamicPrerequisites": true
+  },
+  "questSequence": [
+    {
+      "questId": "Q1",
+      "title": "Basic Knowledge Check",
+      "metadata": {
+        "description": "Test your fundamental understanding",
+        "prerequisite": null,
+        "isQ0": false
+      },
+      "badgeDescription": "🎯 **Knowledge Seeker** - You've demonstrated solid foundational knowledge!",
+      "tasks": {
+        "T1": {
+          "desc": "What is the primary purpose of version control systems like Git?",
+          "type": "multiple-choice",
+          "points": 10,
+          "xp": 5,
+          "accept": "**Objective:** Test understanding of version control basics\n\n**Question:** What is the primary purpose of version control systems like Git?\n\n**Options:**\nA) To make code run faster\nB) To track changes and collaborate on code\nC) To automatically fix bugs\nD) To create backups of files\n\n**Help:** Think about what developers need when working together on the same project.",
+          "success": "✅ **Correct!** Version control systems like Git are primarily used to track changes and enable collaboration on code. This allows multiple developers to work on the same project while keeping track of who made what changes and when.",
+          "error": "❌ **Incorrect!** While version control can help with backups and even indirectly with code quality, its primary purpose is to track changes and enable collaboration on code. Try again!",
+          "answer": "B",
+          "detailedHints": [
+            {
+              "sequence": 1,
+              "content": "Think about what happens when multiple people work on the same project. How do they know what changes were made?",
+              "penalty": 2
+            },
+            {
+              "sequence": 2,
+              "content": "The word 'version' in 'version control' should give you a clue about what it tracks.",
+              "penalty": 3
+            },
+            {
+              "sequence": 3,
+              "content": "Git is used by teams to work together on software projects. What would be the main benefit of using it?",
+              "penalty": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "questId": "Q2",
+      "title": "Advanced Concepts",
+      "metadata": {
+        "description": "Test your understanding of more advanced topics",
+        "prerequisite": "Q1",
+        "isQ0": false
+      },
+      "badgeDescription": "🧠 **Advanced Thinker** - You've mastered complex concepts and shown deep understanding!",
+      "tasks": {
+        "T1": {
+          "desc": "Which of the following best describes the concept of 'technical debt'?",
+          "type": "multiple-choice",
+          "points": 15,
+          "xp": 8,
+          "accept": "**Objective:** Test understanding of software development concepts\n\n**Question:** Which of the following best describes the concept of 'technical debt'?\n\n**Options:**\nA) Money owed to software developers\nB) The cost of additional work caused by choosing an easy solution now instead of a better approach\nC) The amount of time spent debugging code\nD) The cost of software licenses and tools\n\n**Help:** Think about what happens when you take shortcuts in software development.",
+          "success": "✅ **Excellent!** Technical debt is indeed the cost of additional work caused by choosing an easy solution now instead of a better approach. It's like taking a loan - you get immediate benefits but pay interest later in the form of more difficult maintenance and development.",
+          "error": "❌ **Not quite right!** Technical debt isn't about money owed to developers or licensing costs. It's about the future cost of choosing quick, easy solutions over better long-term approaches. Try again!",
+          "answer": "B",
+          "detailedHints": [
+            {
+              "sequence": 1,
+              "content": "Think about what 'debt' means in this context. It's not financial debt, but something you'll have to 'pay back' later.",
+              "penalty": 2
+            },
+            {
+              "sequence": 2,
+              "content": "When developers take shortcuts to get something working quickly, what problems might they create for the future?",
+              "penalty": 3
+            },
+            {
+              "sequence": 3,
+              "content": "The key is in the word 'debt' - it's something that accumulates and must be paid back, usually with interest (more work later).",
+              "penalty": 5
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "map_repo_link": "https://github.com/your-org/your-oss-repo"
+}

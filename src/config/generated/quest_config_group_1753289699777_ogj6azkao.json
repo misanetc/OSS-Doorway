@@ -1,0 +1,135 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "CUSTOM_CDCD": {
+    "metadata": {
+      "title": "cadc",
+      "description": "adcadc",
+      "prerequisite": null,
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "adcadc",
+      "points": 100,
+      "xp": 100,
+      "hints": [],
+      "type": "get-assigned-user",
+      "ossRepository": "JabRef/jabref",
+      "issueNumber": "11916",
+      "accept": "sfvlkdsancadcad",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 100\n\nGreat work! 🎉",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nYou can type \"help\" for additional guidance.",
+      "answer": ""
+    }
+  },
+  "RESHAPE_INTRO": {
+    "metadata": {
+      "title": "Introduction to RESHAPE Lab",
+      "description": "Learn about the RESHAPE Lab and Open Source Software fundamentals",
+      "prerequisite": "CUSTOM_CDCD",
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "What is the RESHAPE Lab?",
+      "points": 100,
+      "xp": 100,
+      "type": "multiple-choice",
+      "accept": "**Question:** What is the primary focus of the RESHAPE Lab at Northern Arizona University?\n\nA) Hardware engineering and cyber security\nB) Human aspects and educational facets of software engineering\nC) Mobile app development and UI design\nD) Database management and data analytics\n\n**Instructions:** Select the correct answer that best describes the RESHAPE Lab's main research focus.",
+      "success": "✅ **Correct!**\n\nExcellent! The RESHAPE Lab is indeed dedicated to exploring the human aspects and educational facets of software engineering.\n\n**Points earned:** 100\n\nGreat start! 🎉",
+      "error": "❌ **Incorrect Answer**\n\nThat's not quite right. The RESHAPE Lab focuses on the human side of software engineering.\n\n**Hint:** Think about how people interact with software and learn software engineering practices.",
+      "answer": "b",
+      "hints": []
+    },
+    "T2": {
+      "desc": "RESHAPE Lab Leadership",
+      "points": 100,
+      "xp": 100,
+      "type": "multiple-choice",
+      "accept": "**Question:** Who are the two professors leading the RESHAPE Lab?\n\nA) Ana Paula Steinmacher and Bianca Trinkenreich\nB) Igor Steinmacher and Marco Gerosa\nC) Marieli Wessel and Igor Wiese\nD) Jacob Penney and Pedro Oliveira\n\n**Instructions:** Select the correct pair of professors who lead the RESHAPE Lab.",
+      "success": "✅ **Correct!**\n\nPerfect! Igor Steinmacher and Marco Gerosa are indeed the professors leading the RESHAPE Lab at NAU.\n\n**Points earned:** 100\n\nWell done! 🌟",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right combination. Look for the professors specifically mentioned as leading the lab.",
+      "answer": "b",
+      "hints": []
+    }
+  },
+  "RESHAPE_ANALYSIS": {
+    "metadata": {
+      "title": "RESHAPE Lab Repository Analysis",
+      "description": "Analyze the RESHAPE Lab GitHub repository and learn about their research",
+      "prerequisite": "RESHAPE_INTRO",
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "Count Issues in RESHAPE Lab Repository",
+      "points": 150,
+      "xp": 150,
+      "type": "get-issue-count",
+      "ossRepository": "RESHAPELab/reshapelab",
+      "accept": "**Objective:** Analyze the RESHAPE Lab's main repository to understand their project management practices.\n\n**Task:** Go to the repository https://github.com/RESHAPELab/reshapelab and count the number of open issues. Reply with the number.",
+      "success": "✅ **Correct Answer!**\n\nGreat job! You've successfully analyzed the RESHAPE Lab repository.\n\n**Points earned:** 150\n\nExcellent research skills! 🔍",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right number of open issues. Please check the repository again.",
+      "answer": "",
+      "hints": []
+    }
+  },
+  "Q1": {
+    "metadata": {
+      "title": "Exploring the GitHub World",
+      "prerequisite": "RESHAPE_ANALYSIS",
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Explore the issue tracker",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "accept": "### 🎯 Task 1: Find the Issue Tracker\n\n**Objective:** The issue tracker is the hub for project discussions, bug reports, and feature requests. Your goal is to find the issue tracker within our GitHub repository.\n\n**Task:** Visit the GitHub repository in the link below and **COUNT** the number of open issues and provide that number in the comment box to complete the task.\n\n**Outcome:** This task will help you become familiar with how issues are reported, discussed, and tracked. Understanding the volume of discussions is crucial for grasping the project's activity level and areas that might need your contribution.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** issues in our project. \n\nNo worries, though! Mistakes are just stepping stones on the path to learning.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nEach issue represents a story, a problem to solve, or a feature to improve. Finding the correct number is just the start of understanding the broader narrative of our project.\n\nReady for another try? Your correct answer awaits just a click away!",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of issues in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nA new task has appeared in the issues tab.\n\nYour adventure awaits! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡 Hints\n\n**Hint 1:** Make sure you click on the tab called **\"Issues\"** at the top of the page.\n\n",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/b99abf76-785c-498f-b9cb-dc038c349de0",
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡 Hints\n\n**Hint 2:** Make sure you count the right number of Open issues. Enter the number of open issues in the comment box.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/a324ae1d-fa09-493a-a242-214ecc0b90f8",
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    },
+    "T2": {
+      "desc": "Explore the pull-request menu",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "accept": "### 🎯 Task 2: Find the Pull Request Menu\n\n**Objective:** Pull requests are the heart of collaboration in a GitHub repository, allowing you to suggest changes and contribute directly. Your mission is to find the pull request menu within our GitHub repository and gauge the level of ongoing collaborations.\n\n**Task:** Go to the GitHub repository using the link below, find the number of **open** pull requests, and enter it in the comment box below.\n\n**Outcome:** Completing this task will deepen your understanding of how contributions are proposed, discussed, and integrated into the project. Recognizing the volume of open pull requests helps you see the project's dynamic nature and where you might contribute in the future.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** pull requests in our project.\n\nNo worries, though! Mistakes are part of the learning journey, and every misstep is an opportunity for growth.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nConsider this a bit of detective work 🕵️‍♂️.\n\nEvery open pull request is a potential contribution, waiting to enhance the project or fix an underlying issue. Identifying the correct number not only demonstrates your attentiveness but also helps you get acquainted with the contributions landscape of our project.\n\nReady to try again? The accurate count—and a chance to sharpen your project navigation skills—is just a click away!",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of pull requests in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nYou will see a new task in your issues tab!\n\nYour adventure awaits! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡 Hints\n\n**Hint 1:** Look for a tab labeled **\"Pull requests\"** ✉️ at the top of the repository page.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/3fc17d16-03ea-49e8-910e-4ce3055e8be9",
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡 Hints\n\n**Hint 2:** Focus on counting only the **OPEN** pull requests listed there.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/baf54233-19c1-4dc5-8006-9c1974f24dd2",
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    }
+  }
+}
