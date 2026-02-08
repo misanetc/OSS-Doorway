@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "generatedAt": "2025-07-11T18:41:11.013Z",
+    "groupId": "68618e18ad2b9ef2b67586db",
+    "totalQuests": 4,
+    "fixedQuests": 4,
+    "customQuests": 0,
+    "hasDynamicPrerequisites": true,
+    "source": "dynamic_generator"
+  },
+  "quests": [
+    {
+      "id": "Q0",
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "type": "fixed",
+      "sequenceNumber": 0,
+      "isQ0": true,
+      "prerequisites": [],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-11T18:41:11.011Z"
+      }
+    },
+    {
+      "id": "Q2",
+      "title": "Q2: Forking and Contributing to Repositories",
+      "description": "Default description for Q2: Forking and Contributing to Repositories",
+      "type": "fixed",
+      "sequenceNumber": 1,
+      "isQ0": false,
+      "prerequisites": [
+        {
+          "questId": "Q0",
+          "type": "completion",
+          "required": true,
+          "description": "Complete Q0: Introduction to Open Source first",
+          "minScore": 0,
+          "_id": "68715ac6853005bc3149d6b4"
+        }
+      ],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-11T18:41:11.011Z"
+      }
+    },
+    {
+      "id": "Q3",
+      "title": "Q3",
+      "description": "Default description for Q3",
+      "type": "fixed",
+      "sequenceNumber": 2,
+      "isQ0": false,
+      "prerequisites": [
+        {
+          "questId": "Q2",
+          "type": "completion",
+          "required": true,
+          "description": "Complete Q2: Forking and Contributing to Repositories first",
+          "minScore": 0,
+          "_id": "68715ac6853005bc3149d6b6"
+        }
+      ],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-11T18:41:11.011Z"
+      }
+    },
+    {
+      "id": "Q1",
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Default description for Q1: Understanding OSS Projects and GitHub Basics",
+      "type": "fixed",
+      "sequenceNumber": 3,
+      "isQ0": false,
+      "prerequisites": [
+        {
+          "questId": "Q3",
+          "type": "completion",
+          "required": true,
+          "description": "Complete Q3 first",
+          "minScore": 0,
+          "_id": "68715ac6853005bc3149d6b8"
+        }
+      ],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-11T18:41:11.011Z"
+      }
+    }
+  ]
+}

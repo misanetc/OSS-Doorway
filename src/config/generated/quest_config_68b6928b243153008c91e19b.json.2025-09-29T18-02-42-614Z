@@ -1,0 +1,349 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Learn the fundamentals of open source software and GitHub workflow",
+      "prerequisite": null,
+      "type": "general",
+      "groupId": "68b6928b243153008c91e19b_purple_1756795777898"
+    },
+    "T1": {
+      "desc": "Explore the issue tracker",
+      "points": 20,
+      "xp": 20,
+      "type": "get-issue-count",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 1: Find the Issue Tracker\n\n**Objective:** The issue tracker is the hub for project discussions, bug reports, and feature requests. Your goal is to find the issue tracker within our GitHub repository.\n\n**Task:** Visit the GitHub repository in the link below and **COUNT** the number of open issues and provide that number in the comment box to complete the task.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Outcome:** This task will help you become familiar with how issues are reported, discussed, and tracked. Understanding the volume of discussions is crucial for grasping the project's activity level and areas that might need your contribution.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of issues in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nA new task has appeared in the issues tab.\n\nYour adventure awaits! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** issues in our project. \n\nNo worries, though! Mistakes are just stepping stones on the path to learning.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nEach issue represents a story, a problem to solve, or a feature to improve. Finding the correct number is just the start of understanding the broader narrative of our project.\n\nReady for another try? Your correct answer awaits just a click away!",
+      "answer": "",
+      "hints": []
+    },
+    "T2": {
+      "desc": "Explore the fork button",
+      "points": 20,
+      "xp": 20,
+      "type": "multiple-choice",
+      "accept": "**Question:** ### 🎯 Task 3: Locate the Fork Button \n\n**Objective:** Forking is a cornerstone of GitHub collaboration. It enables you to create a personal copy of a repository so you can experiment with changes without affecting the original project.\n\n**Task:** Go to the GitHub repository using the link below, locate the **Fork** button, and note where it's positioned.\n\n**Choose the option that best describes where the \"Fork\" button is located.**\n\nA) Bottom-left corner of the page\nB) Directly under the repository description\nC) Next to the \"Watch\" and \"Star\" buttons\nD) In the repository's \"Settings\" tab\n\n**Instructions:** Select the correct answer.",
+      "success": "### 🌟 Congratulations! You've Got It Right!\n\nYou've correctly identified the fork button's location within a GitHub repository as the top-right corner of the page, showcasing your growing familiarity with GitHub's interface and tools for collaboration.\n\nAs a reward for your keen observation and learning skills, you've earned ${experiencePoints} experience points!\n\n>🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nFantastic work! The path you're on is filled with learning and achievement. Each task you complete propels you further in your journey through the world of open-source collaboration.\n\nAre you ready to tackle the next challenge? More adventures and rewards await!\n\nTo dive into your next task, look in the issues tab!\n\nThe adventure continues! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the location you've selected for the fork button doesn't align with its typical placement in a GitHub repository.\n\nNo worries, though! Mistakes are simply steps on the path to mastery, and every attempt brings you closer to understanding.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nThis is a bit like a treasure hunt 🗺️.\n\nFinding the fork button is a fundamental skill for navigating GitHub and making your mark on projects. Correctly identifying its location ensures you're ready to start experimenting and contributing on your own terms.\n\nReady for another try? Your correct answer is just a decision away!\n\n**Please select the correct answer from the options below:**\n\nA) Bottom-left corner of the page\nB) Directly under the repository description\nC) Top-right corner of the page\nD) In the repository's \"Settings\" tab\n\n**Type** the letter in the comment box to complete this task.",
+      "answer": "C",
+      "question": "### 🎯 Task 3: Locate the Fork Button \n\n**Objective:** Forking is a cornerstone of GitHub collaboration. It enables you to create a personal copy of a repository so you can experiment with changes without affecting the original project.\n\n**Task:** Go to the GitHub repository using the link below, locate the **Fork** button, and note where it's positioned.\n\n**Choose the option that best describes where the \"Fork\" button is located.**\n\n",
+      "options": [
+        {
+          "label": "A",
+          "value": "Bottom-left corner of the page"
+        },
+        {
+          "label": "B",
+          "value": "Directly under the repository description"
+        },
+        {
+          "label": "C",
+          "value": "Next to the \"Watch\" and \"Star\" buttons"
+        },
+        {
+          "label": "D",
+          "value": "In the repository's \"Settings\" tab"
+        }
+      ],
+      "hints": []
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Healey",
+      "description": "Healey",
+      "prerequisite": "Q1",
+      "type": "custom",
+      "groupId": "68b6928b243153008c91e19b_purple_1756795777898"
+    },
+    "T1": {
+      "title": "Healey",
+      "taskTitle": "Healey",
+      "desc": "Healey",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "multiple-choice",
+      "accept": "**Question:** Healey\n\nA) Healey\nB) Healey\nC) Healey\n\n**Instructions:** Select the correct answer.",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "c",
+      "question": "Healey",
+      "options": [
+        {
+          "label": "A",
+          "value": "Healey"
+        },
+        {
+          "label": "B",
+          "value": "Healey"
+        },
+        {
+          "label": "C",
+          "value": "Healey"
+        }
+      ]
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "Lyonne",
+      "description": "Lyonne",
+      "prerequisite": "Q2",
+      "type": "custom",
+      "groupId": "68b6928b243153008c91e19b_purple_1756795777898"
+    },
+    "T1": {
+      "title": "Lyonne",
+      "taskTitle": "Lyonne",
+      "desc": "Lyonne",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "multiple-choice",
+      "accept": "**Question:** Lyonne\n\nA) Lyonne\nB) Lyonne\nC) Lyonne\nD) Lyonne\nE) Lyonne\n\n**Instructions:** Select the correct answer.",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "e",
+      "question": "Lyonne",
+      "options": [
+        {
+          "label": "A",
+          "value": "Lyonne"
+        },
+        {
+          "label": "B",
+          "value": "Lyonne"
+        },
+        {
+          "label": "C",
+          "value": "Lyonne"
+        },
+        {
+          "label": "D",
+          "value": "Lyonne"
+        },
+        {
+          "label": "E",
+          "value": "Lyonne"
+        }
+      ]
+    }
+  },
+  "Q4": {
+    "metadata": {
+      "title": "Q4: dc",
+      "description": "dacdacdacad",
+      "prerequisite": "Q3",
+      "type": "custom"
+    },
+    "T1": {
+      "type": "multiple-choice",
+      "title": "adcadcad",
+      "taskTitle": "adcadcad",
+      "desc": "adcadcad",
+      "points": 20,
+      "xp": 20,
+      "accept": "",
+      "success": "cdacad",
+      "error": "cadcad",
+      "answer": "C",
+      "correctAnswer": "C",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": "dacad"
+        },
+        {
+          "label": "B",
+          "value": "adcad"
+        },
+        {
+          "label": "C",
+          "value": "acdcad"
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "adc",
+      "answerType": ""
+    },
+    "T2": {
+      "type": "llm-text-validation",
+      "title": "New Task 2",
+      "taskTitle": "New Task 2",
+      "desc": "New Task 2",
+      "points": 20,
+      "xp": 20,
+      "accept": "3 letter word",
+      "success": "dacadc",
+      "error": "cadcad",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide a 3 letter word"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    },
+    "T3": {
+      "type": "multiple-choice",
+      "title": "New Task 3",
+      "points": 100,
+      "accept": "",
+      "success": "",
+      "error": "",
+      "taskTitle": "New Task 3",
+      "desc": "New Task 3"
+    },
+    "T4": {
+      "type": "multiple-choice",
+      "title": "New Task 4",
+      "points": 100,
+      "accept": "",
+      "success": "",
+      "error": "",
+      "taskTitle": "New Task 4",
+      "desc": "New Task 4"
+    },
+    "T5": {
+      "type": "multiple-choice",
+      "title": "New Task 5",
+      "taskTitle": "New Task 5",
+      "desc": "New Task 5",
+      "points": 100,
+      "xp": 0,
+      "accept": "",
+      "success": "cdacadca",
+      "error": "dacadcds",
+      "answer": "C",
+      "correctAnswer": "C",
+      "question": "udacad",
+      "options": [
+        {
+          "label": "A",
+          "value": "cdacad"
+        },
+        {
+          "label": "B",
+          "value": "c"
+        },
+        {
+          "label": "C",
+          "value": "cdcda"
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    },
+    "T6": {
+      "type": "multiple-choice",
+      "title": "New Task 6",
+      "points": 100,
+      "accept": "",
+      "success": "",
+      "error": "",
+      "taskTitle": "New Task 6",
+      "desc": "New Task 6"
+    },
+    "T7": {
+      "type": "multiple-choice",
+      "title": "New Task 7",
+      "points": 100,
+      "accept": "",
+      "success": "",
+      "error": "",
+      "taskTitle": "New Task 7",
+      "desc": "New Task 7"
+    }
+  }
+}

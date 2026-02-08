@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "generatedAt": "2025-07-20T17:35:34.621Z",
+    "groupId": "68772bf2c7cd1d761ac22878",
+    "totalQuests": 4,
+    "fixedQuests": 4,
+    "customQuests": 0,
+    "hasDynamicPrerequisites": true,
+    "source": "dynamic_generator"
+  },
+  "quests": [
+    {
+      "id": "Q0",
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "type": "fixed",
+      "sequenceNumber": 0,
+      "isQ0": true,
+      "prerequisites": [],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-20T17:35:34.620Z"
+      }
+    },
+    {
+      "id": "Q1",
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Default description for Q1: Understanding OSS Projects and GitHub Basics",
+      "type": "fixed",
+      "sequenceNumber": 2,
+      "isQ0": false,
+      "prerequisites": [
+        {
+          "questId": "6860a9f7233ec2d6f7451539",
+          "type": "completion",
+          "required": true,
+          "description": "Complete ccc dvdv  first",
+          "minScore": 0,
+          "_id": "6879e06c128352a08d505da7"
+        }
+      ],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-20T17:35:34.621Z"
+      }
+    },
+    {
+      "id": "Q2",
+      "title": "Q2: Forking and Contributing to Repositories",
+      "description": "Default description for Q2: Forking and Contributing to Repositories",
+      "type": "fixed",
+      "sequenceNumber": 3,
+      "isQ0": false,
+      "prerequisites": [
+        {
+          "questId": "Q1",
+          "type": "completion",
+          "required": true,
+          "description": "Complete Q1: Understanding OSS Projects and GitHub Basics first",
+          "minScore": 0,
+          "_id": "6879e06c128352a08d505da9"
+        }
+      ],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-20T17:35:34.621Z"
+      }
+    },
+    {
+      "id": "Q3",
+      "title": "Q3: Creating Pull Requests and Code Reviews",
+      "description": "Default description for Q3: Creating Pull Requests and Code Reviews",
+      "type": "fixed",
+      "sequenceNumber": 4,
+      "isQ0": false,
+      "prerequisites": [
+        {
+          "questId": "Q2",
+          "type": "completion",
+          "required": true,
+          "description": "Complete Q2: Forking and Contributing to Repositories first",
+          "minScore": 0,
+          "_id": "6879e06c128352a08d505dab"
+        }
+      ],
+      "tasks": [],
+      "metadata": {
+        "source": "default_generated",
+        "lastUpdated": "2025-07-20T17:35:34.621Z"
+      }
+    }
+  ]
+}

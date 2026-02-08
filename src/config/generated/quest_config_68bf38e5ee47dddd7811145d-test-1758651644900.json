@@ -1,0 +1,83 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "dscsad",
+      "description": "csdcsdcsd",
+      "prerequisite": null,
+      "type": "custom",
+      "groupId": "68bf38e5ee47dddd7811145d-test-1758651644900"
+    },
+    "T1": {
+      "type": "multiple-choice",
+      "title": "xxxxxx",
+      "taskTitle": "xxxxxx",
+      "desc": "xxxxxx",
+      "points": 13,
+      "xp": 13,
+      "accept": "cdscdscsdcsdcdsc",
+      "success": "scdc",
+      "error": "sdcsdcsdcs",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "xxxx",
+      "options": [
+        {
+          "label": "A",
+          "value": "xx"
+        },
+        {
+          "label": "B",
+          "value": "xxxx"
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    },
+    "T2": {
+      "title": "scdcsdc",
+      "taskTitle": "scdcsdc",
+      "desc": "scdcsdc",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "csdcsdcsd",
+      "success": "csdc",
+      "error": "sdcsdc",
+      "answer": ""
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q0": {
+    "metadata": {
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "prerequisite": null,
+      "type": "fixed"
+    }
+  },
+  "687e5ed4d1881690b6d6f8aa": {
+    "metadata": {
+      "title": "837 Issue Count",
+      "description": "",
+      "prerequisite": {
+        "questId": "Q0",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q0: Introduction to Open Source first",
+        "minScore": 0,
+        "_id": "687e5ef0d1881690b6d6f9e1"
+      },
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "td 837 Issue Count",
+      "points": 100,
+      "xp": 100,
+      "type": "get-issue-count",
+      "ossRepository": ""
+    }
+  },
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Default description for Q1: Understanding OSS Projects and GitHub Basics",
+      "prerequisite": {
+        "questId": "687e5ed4d1881690b6d6f8aa",
+        "type": "completion",
+        "required": true,
+        "description": "Complete 837 Issue Count first",
+        "minScore": 0,
+        "_id": "687e5ef0d1881690b6d6f9e3"
+      },
+      "type": "fixed"
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Q2: Forking and Contributing to Repositories",
+      "description": "Default description for Q2: Forking and Contributing to Repositories",
+      "prerequisite": {
+        "questId": "Q1",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q1: Understanding OSS Projects and GitHub Basics first",
+        "minScore": 0,
+        "_id": "687e5ef0d1881690b6d6f9e5"
+      },
+      "type": "fixed"
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "Q3: Creating Pull Requests and Code Reviews",
+      "description": "Default description for Q3: Creating Pull Requests and Code Reviews",
+      "prerequisite": {
+        "questId": "Q2",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q2: Forking and Contributing to Repositories first",
+        "minScore": 0,
+        "_id": "687e5ef0d1881690b6d6f9e7"
+      },
+      "type": "fixed"
+    }
+  }
+}

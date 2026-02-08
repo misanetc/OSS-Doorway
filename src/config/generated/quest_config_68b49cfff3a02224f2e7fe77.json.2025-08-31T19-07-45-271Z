@@ -1,0 +1,27 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "scdfvcsd",
+      "description": "vcsfdvsfvfsvsf",
+      "prerequisite": "Q1",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "cdscsdc",
+      "taskTitle": "cdscsdc",
+      "desc": "cdscsdc",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "collect-info",
+      "accept": "dsccsdcsdcsdcsdc",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "",
+      "saveValidatedData": true,
+      "savedDataName": "collected_info"
+    }
+  }
+}

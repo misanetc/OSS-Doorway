@@ -1,0 +1,33 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q0": {
+    "metadata": {
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "prerequisite": null,
+      "type": "fixed"
+    }
+  },
+  "687e5ff3c9dc7339577cdda0": {
+    "metadata": {
+      "title": "841 issue count",
+      "description": "",
+      "prerequisite": {
+        "questId": "Q0",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q0: Introduction to Open Source first",
+        "minScore": 0,
+        "_id": "687e70edc9dc7339577ce7ab"
+      },
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "td 841 issue count",
+      "points": 100,
+      "xp": 100,
+      "type": "get-issue-count",
+      "ossRepository": ""
+    }
+  }
+}

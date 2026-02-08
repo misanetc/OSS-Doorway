@@ -1,0 +1,26 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q0": {
+    "metadata": {
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "prerequisite": null,
+      "type": "fixed"
+    }
+  },
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Default description for Q1: Understanding OSS Projects and GitHub Basics",
+      "prerequisite": {
+        "questId": "Q0",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q0: Introduction to Open Source first",
+        "minScore": 0,
+        "_id": "687e70cec9dc7339577ce799"
+      },
+      "type": "fixed"
+    }
+  }
+}

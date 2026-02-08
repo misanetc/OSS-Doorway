@@ -1,0 +1,37 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "A-0.1 - Intro to the Course",
+      "description": "",
+      "prerequisite": null,
+      "type": "custom"
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "A-1.1",
+      "description": "A-1.1",
+      "prerequisite": "Q1",
+      "type": "custom"
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "A-2.1 - Software Engineering Tools",
+      "description": "Goal: You will gain a deeper understanding of the tools used in software engineering.",
+      "prerequisite": "Q2",
+      "type": "custom",
+      "sequenceNumber": 0,
+      "groupId": "68accc656847fdb7c19b1f0a-test"
+    }
+  },
+  "Q4": {
+    "metadata": {
+      "title": "Q4: A-3.1 - Software Interception",
+      "description": "A-3.1 - Software Interception",
+      "prerequisite": "Q3",
+      "type": "custom"
+    }
+  }
+}

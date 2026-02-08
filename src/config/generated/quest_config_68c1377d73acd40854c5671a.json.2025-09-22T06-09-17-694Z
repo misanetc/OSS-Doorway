@@ -1,0 +1,56 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "Q1",
+      "description": "",
+      "prerequisite": null,
+      "type": "custom"
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Q2: asdas",
+      "description": "dasdas",
+      "prerequisite": "Q1",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "cadsc",
+      "taskTitle": "cadsc",
+      "desc": "cadsc",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "multiple-choice",
+      "accept": "**Question:** acdc\n\nA) adc\nB) adcadc\nC) cadcad\nD) cadcdac\nE) cdacad\n\n**Instructions:** Select the correct answer.",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "d",
+      "question": "acdc",
+      "options": [
+        {
+          "label": "A",
+          "value": "adc"
+        },
+        {
+          "label": "B",
+          "value": "adcadc"
+        },
+        {
+          "label": "C",
+          "value": "cadcad"
+        },
+        {
+          "label": "D",
+          "value": "cadcdac"
+        },
+        {
+          "label": "E",
+          "value": "cdacad"
+        }
+      ]
+    }
+  }
+}

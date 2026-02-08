@@ -1,0 +1,21 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "TEST_QUEST": {
+    "metadata": {
+      "title": "Test Quest",
+      "description": "A test quest",
+      "prerequisite": null,
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "Test task",
+      "points": 100,
+      "xp": 100,
+      "type": "multiple-choice",
+      "accept": "Test question",
+      "success": "Success!",
+      "error": "Try again",
+      "answer": "a"
+    }
+  }
+}

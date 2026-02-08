@@ -1,0 +1,108 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "cda",
+      "description": "cdacda",
+      "prerequisite": null,
+      "type": "custom",
+      "groupId": "68c1377d73acd40854c5671a-test-1758245123234"
+    },
+    "T1": {
+      "type": "image-validation",
+      "title": "adcadcda dacadcdc",
+      "taskTitle": "adcadcda dacadcdc",
+      "desc": "adcadcda dacadcdc",
+      "points": 1,
+      "xp": 1,
+      "accept": "dscdcdcdcddd",
+      "success": "dsacdsc",
+      "error": "dcdscdscds",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "the image must be a use case diagram",
+        "validationCriteria": "the image must be a use case diagram",
+        "validationParameters": [],
+        "enableDetailedFeedback": true
+      },
+      "questNotes": "dacdas",
+      "answerType": ""
+    },
+    "T2": {
+      "type": "assigned",
+      "title": "Newdscdsc",
+      "taskTitle": "Newdscdsc",
+      "desc": "Newdscdsc",
+      "points": 1,
+      "xp": 1,
+      "accept": "cdscdcdsc",
+      "success": "sdcdc",
+      "error": "cdacdsacd",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "dscdsc/dscdc",
+      "ossRepository": "dscdsc/dscdc",
+      "issueNumber": "22",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "sdcsdcdsc",
+      "answerType": ""
+    }
+  }
+}

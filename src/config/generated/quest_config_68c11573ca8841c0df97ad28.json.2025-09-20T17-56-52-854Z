@@ -1,0 +1,62 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics.",
+      "description": "Learn the fundamentals of open source software and GitHub workflow",
+      "prerequisite": null,
+      "type": "general",
+      "groupId": "68c11573ca8841c0df97ad28_purple_1757485602916"
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "aweelk",
+      "description": "aweelk",
+      "prerequisite": "Q1",
+      "type": "custom",
+      "groupId": "68c11573ca8841c0df97ad28_purple_1757485602916"
+    },
+    "T1": {
+      "title": "aweelk",
+      "taskTitle": "aweelk",
+      "desc": "aweelk",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "collect-info",
+      "accept": "aweelk",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "",
+      "saveValidatedData": true,
+      "savedDataName": "collected_info"
+    },
+    "T2": {
+      "title": "aweelk",
+      "taskTitle": "aweelk",
+      "desc": "aweelk",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "multiple-choice",
+      "accept": "**Question:** aweelk\n\nA) aweelk\nB) aweelk\n\n**Instructions:** Select the correct answer.",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 20\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.\n\n**Note:** This is a non-graded task - any response will be accepted.",
+      "answer": "a",
+      "question": "aweelk",
+      "options": [
+        {
+          "label": "A",
+          "value": "aweelk"
+        },
+        {
+          "label": "B",
+          "value": "aweelk"
+        }
+      ]
+    }
+  }
+}

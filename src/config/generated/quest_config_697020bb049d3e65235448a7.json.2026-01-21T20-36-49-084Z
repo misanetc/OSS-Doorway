@@ -1,0 +1,1054 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Learn the fundamentals of open source software and GitHub workflow",
+      "prerequisite": null,
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Explore the issue tracker",
+      "points": 20,
+      "xp": 20,
+      "type": "get-issue-count",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 1: Find the Issue Tracker\n\n**Objective:** The issue tracker is the hub for project discussions, bug reports, and feature requests. Your goal is to find the issue tracker within our GitHub repository.\n\n**Task:** Visit the GitHub repository in the link below and **COUNT** the number of open issues and provide that number in the comment box to complete the task.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Outcome:** This task will help you become familiar with how issues are reported, discussed, and tracked. Understanding the volume of discussions is crucial for grasping the project's activity level and areas that might need your contribution.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of issues in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nA new task has appeared in the issues tab.\n\nYour adventure awaits! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** issues in our project. \n\nNo worries, though! Mistakes are just stepping stones on the path to learning.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nEach issue represents a story, a problem to solve, or a feature to improve. Finding the correct number is just the start of understanding the broader narrative of our project.\n\nReady for another try? Your correct answer awaits just a click away!",
+      "answer": "",
+      "hints": []
+    },
+    "T2": {
+      "desc": "Explore the pull-request menu",
+      "points": 20,
+      "xp": 20,
+      "type": "get-pr-count",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 2: Find the Pull Request Menu\n\n**Objective:** Pull requests are the heart of collaboration in a GitHub repository, allowing you to suggest changes and contribute directly. Your mission is to find the pull request menu within our GitHub repository and gauge the level of ongoing collaborations.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo) \n\n **Task:** Go to the GitHub repository using the link below, find the number of **open** pull requests, and enter it in the comment box below.\n\n**Outcome:** Completing this task will deepen your understanding of how contributions are proposed, discussed, and integrated into the project. Recognizing the volume of open pull requests helps you see the project's dynamic nature and where you might contribute in the future.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of pull requests in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nYou will see a new task in your issues tab!\n\nYour adventure awaits! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** pull requests in our project.\n\nNo worries, though! Mistakes are part of the learning journey, and every misstep is an opportunity for growth.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nConsider this a bit of detective work 🕵️‍♂️.\n\nEvery open pull request is a potential contribution, waiting to enhance the project or fix an underlying issue. Identifying the correct number not only demonstrates your attentiveness but also helps you get acquainted with the contributions landscape of our project.\n\nReady to try again? The accurate count—and a chance to sharpen your project navigation skills—is just a click away!",
+      "answer": "",
+      "hints": []
+    },
+    "T3": {
+      "desc": "Explore the fork button",
+      "points": 20,
+      "xp": 20,
+      "type": "multiple-choice",
+      "accept": "**Question:** ### 🎯 Task 3: Locate the Fork Button \n\n**Objective:** Forking is a cornerstone of GitHub collaboration. It enables you to create a personal copy of a repository so you can experiment with changes without affecting the original project.\n\n**Task:** Go to the GitHub repository using the link below, locate the **Fork** button, and note where it's positioned.\n\n**Choose the option that best describes where the \"Fork\" button is located.**\n\nA) Bottom-left corner of the page\nB) Directly under the repository description\nC) Next to the \"Watch\" and \"Star\" buttons\nD) In the repository's \"Settings\" tab\n\n**Instructions:** Select the correct answer.",
+      "success": "### 🌟 Congratulations! You've Got It Right!\n\nYou've correctly identified the fork button's location within a GitHub repository as the top-right corner of the page, showcasing your growing familiarity with GitHub's interface and tools for collaboration.\n\nAs a reward for your keen observation and learning skills, you've earned ${experiencePoints} experience points!\n\n>🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nFantastic work! The path you're on is filled with learning and achievement. Each task you complete propels you further in your journey through the world of open-source collaboration.\n\nAre you ready to tackle the next challenge? More adventures and rewards await!\n\nTo dive into your next task, look in the issues tab!\n\nThe adventure continues! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the location you've selected for the fork button doesn't align with its typical placement in a GitHub repository.\n\nNo worries, though! Mistakes are simply steps on the path to mastery, and every attempt brings you closer to understanding.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nThis is a bit like a treasure hunt 🗺️.\n\nFinding the fork button is a fundamental skill for navigating GitHub and making your mark on projects. Correctly identifying its location ensures you're ready to start experimenting and contributing on your own terms.\n\nReady for another try? Your correct answer is just a decision away!\n\n**Please select the correct answer from the options below:**\n\nA) Bottom-left corner of the page\nB) Directly under the repository description\nC) Top-right corner of the page\nD) In the repository's \"Settings\" tab\n\n**Type** the letter in the comment box to complete this task.",
+      "answer": "C",
+      "question": "### 🎯 Task 3: Locate the Fork Button \n\n**Objective:** Forking is a cornerstone of GitHub collaboration. It enables you to create a personal copy of a repository so you can experiment with changes without affecting the original project.\n\n**Task:** Go to the GitHub repository using the link below, locate the **Fork** button, and note where it's positioned.\n\n**Choose the option that best describes where the \"Fork\" button is located.**\n\n",
+      "options": [
+        {
+          "label": "A",
+          "value": "Bottom-left corner of the page"
+        },
+        {
+          "label": "B",
+          "value": "Directly under the repository description"
+        },
+        {
+          "label": "C",
+          "value": "Next to the \"Watch\" and \"Star\" buttons"
+        },
+        {
+          "label": "D",
+          "value": "In the repository's \"Settings\" tab"
+        }
+      ],
+      "hints": []
+    },
+    "T4": {
+      "desc": "Explore the readme file",
+      "points": 20,
+      "xp": 20,
+      "type": "multiple-choice",
+      "accept": "**Question:** ### 🎯 Task 4: Locate the README File\n\n**Objective:** The README file serves as the welcoming guide and introduction to a project, providing essential information, instructions, and insights.\n\n**Task:** Go to the GitHub repository using the link below, find the **README** section, and identify which of the following sections is listed there.\n\n**Which of the following sections is within the README file:**\n\nA) Functionality\nB) Design\nC) Architecture\nD) Contributing\n\n**Instructions:** Select the correct answer.",
+      "success": "### 🌟 Congratulations! You've Got It Right!\n\nYou've successfully identified a key piece of information or instruction from the README file, demonstrating your thorough attention to detail and commitment to understanding the project.\n\nAs a reward for your keen observation and learning skills, you've earned ${experiencePoints} experience points!\n\n>🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you're just **${pointsRemaining} points away** from leveling up!.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nFantastic work! The path you're on is filled with learning and achievement. Each task you complete propels you further in your journey through the world of open-source collaboration.\n\nAre you ready to tackle the next challenge? More adventures and rewards are on the horizon! \n\nThere will be a new task in your issues tab.\n\nThe adventure continues! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt seems the information you've shared from the README file doesn't quite match what we were looking for, or perhaps it was misunderstood.\n\nDon't fret, though! Each step, including the missteps, is part of the journey towards greater knowledge and proficiency.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nConsider this a chance to dive deeper 🤿.\n\nThe README file is packed with insights about the project, often hiding gems of information crucial for new contributors. By revisiting and reflecting on its content, you're not just completing a task but also building a foundation for meaningful contributions.\n\nReady to give it another go? The README file awaits with the details you need to move forward!\n\n**Please select the correct answer from the options below based on the sessions described in the README file:**\n\nA) Functionality\nB) Design\nC) Architecture\nD) Contributing\n\n**Type** the letter in the comment box to complete this task.",
+      "answer": "D",
+      "question": "### 🎯 Task 4: Locate the README File\n\n**Objective:** The README file serves as the welcoming guide and introduction to a project, providing essential information, instructions, and insights.\n\n**Task:** Go to the GitHub repository using the link below, find the **README** section, and identify which of the following sections is listed there.\n\n**Which of the following sections is within the README file:**\n\nA) Functionality\nB) Design\nC) Architecture\nD) Contributing\n\n**Instructions:** Select the correct answer.",
+      "options": [
+        {
+          "label": "A",
+          "value": "Functionality"
+        },
+        {
+          "label": "B",
+          "value": "Design"
+        },
+        {
+          "label": "C",
+          "value": "Architecture"
+        },
+        {
+          "label": "D",
+          "value": "Contributing"
+        }
+      ],
+      "hints": []
+    },
+    "T5": {
+      "desc": "Explore the contributors",
+      "points": 20,
+      "xp": 20,
+      "type": "get-top-contributor",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 5: Discover the Contributors \n\n**Objective:** Understanding who has contributed to a project can provide insights into the project's community and potentially whom to reach out to for collaboration or questions.\n\n**Task:** Go to the GitHub repository using the link below, locate the **number 1** contributor, and **TYPE** their username in the comment box. Do NOT include any symbols.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo) \n\n**Outcome:** This task will help you become familiar with the collaborative nature of open-source projects on GitHub. Identifying contributors helps you understand the project's community size and diversity, offering a window into the people behind the project.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "success": "### 🌟 Congratulations! You've Reached a New Level!\n\nWith your latest achievement, you've accurately identified the number of contributors to our project, demonstrating not just your ability to navigate GitHub but also your appreciation for community collaboration.\n\nAs a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You've now accomplished a total of **${currentPoints} points**, achieving a remarkable milestone in your journey. This success is a testament to your dedication, learning, and contributions thus far.\n\n🎯 **Quest Completion:** You've successfully completed the tasks for this quest, leaving only the remaining quiz. This accomplishment signifies your mastery over the tasks at hand and your readiness to embark on new challenges and quests within the GitHub realm and beyond.\n\n> 🌟 🌟 🌟\n\nIncredible work! Your journey through this quest has been a tale of persistence, learning, and growth. Each task you've completed has not only contributed to your knowledge but has also paved the way for future adventures in open-source collaboration.\n\n**🚀 Ready for New Horizons:** With this quest behind you, new quests await, brimming with opportunities for exploration, learning, and making an impact.\n\nTo begin your next adventure, keep an eye out for the command or instructions that will introduce your next task. Your dedication and skills are invaluable assets on this journey of continuous learning and contribution.\n\nOnward to new quests and achievements! 🌟\n\n",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt seems the number of contributors you've mentioned doesn't align with the current roster of contributors to our project.\n\nBut remember, every error is a stepping stone towards greater understanding and skill.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nThink of this as honing your analytical skills 🔍.\n\nEach contributor represents a unique contribution to the project, from code commits to documentation. Recognizing the breadth and depth of the community's engagement is crucial for appreciating the collective effort involved in open-source projects.\n\nAre you ready for another attempt? The correct number, and a chance to deepen your understanding of our project's community, is just a few clicks away!",
+      "answer": "",
+      "hints": []
+    },
+    "T6": {
+      "desc": "Quiz",
+      "points": 20,
+      "xp": 20,
+      "type": "quiz",
+      "questions": [
+        {
+          "question": "What is the primary purpose of the issue tracker in a GitHub repository?",
+          "optionA": "To list all contributors to the project",
+          "optionB": "To track bug reports, feature requests, and project discussions",
+          "optionC": "To store documentation and project guidelines",
+          "optionD": "To manage pull requests and merges",
+          "correctAnswer": "b",
+          "explanation": ""
+        },
+        {
+          "question": "Which statement best describes a pull request on GitHub?",
+          "optionA": "A way to propose changes to a repository, allowing for code review and discussion before integration",
+          "optionB": "A method of archiving issues and marking them as resolved",
+          "optionC": "A feature used for backing up repository data to a different server",
+          "optionD": "A section where repository settings and configurations are modified",
+          "correctAnswer": "a",
+          "explanation": ""
+        },
+        {
+          "question": "Why would you fork a repository on GitHub?",
+          "optionA": "To permanently delete it from your account",
+          "optionB": "To merge two different repositories into one",
+          "optionC": "To create a personal copy where you can experiment and make changes without affecting the original",
+          "optionD": "To mark it as one of your favorite projects",
+          "correctAnswer": "c",
+          "explanation": ""
+        },
+        {
+          "question": "What information is typically found in a README file of a GitHub project?",
+          "optionA": "The project's history and commit logs",
+          "optionB": "A guide on how to contribute, along with an overview of the project",
+          "optionC": "Personal information about the contributors",
+          "optionD": "All the issues that have ever been reported",
+          "correctAnswer": "b",
+          "explanation": ""
+        },
+        {
+          "question": "How can understanding who has contributed the most to a project be useful?",
+          "optionA": "It ensures that you get paid for your contributions",
+          "optionB": "It prevents other people from making changes to your code",
+          "optionC": "It lets you change the project's license to your preference",
+          "optionD": "It helps identify the project's most active users and potential people to reach out to for guidance",
+          "correctAnswer": "d",
+          "explanation": ""
+        }
+      ],
+      "accept": "### 🧠 Quest 1 Quiz \n Answer the following questions to test your knowledge of the GitHub contribution process.\n Note that you may navigate to issues and view your \"closed issues\" to view old tasks that may help you answer these questions! \n\nThere is only one attempt allowed!",
+      "success": "Good Job!",
+      "error": "### Oops, That's Not Quite Right! Check if you have an answer for each question and if you are following the answer pattern: [X, X, X]",
+      "answer": "",
+      "hints": []
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Q2: Dealing With Git",
+      "description": "Dealing With Git",
+      "prerequisite": "Q1",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "Branches In This Repository ",
+      "taskTitle": "Branches In This Repository ",
+      "desc": "Branches In This Repository ",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "the answer should be in line with Branches: master and feature-foo Branch: master f67f266 - \"Adding class B skeleton\" (HEAD) 309b0d7 - \"Adding class A skeleton\" 9c1eeb8 - \"Creating all files (all empty)\" Branch: feature-foo a70a8e9 - \"Adding header of method foo()\" (HEAD) 309b0d7 - \"Adding class A skeleton\" 9c1eeb8 - \"Creating all files (all empty)\""
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "To conduct this, you will have to download [handson.zip](https://github.com/igorsteinmacher/CS499-OSS/blob/main/assignments/handson.zip){:target=\"_blank\"} and unzip it in your local machine. Note: handson folder is a git repository.\n\nList all the branches in this repository and, for each branch, list the commits.\n\n    - Use `git branch` to list the branches in this repository.\n    - Use `git checkout` to explore each branch.\n    - Use `git log --decorate` to explore the structure of commits.",
+      "success": "✅ **Correct!**\n\nExcellent! You got all the branches and listed the commits correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T2": {
+      "title": "Commit Tree",
+      "taskTitle": "Commit Tree",
+      "desc": "Commit Tree",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user should post this commit tree; git log --graph --all * commit f67f266cf420735187053f10d32e2c0f7cbc5a43 (HEAD -> master) | Author: Igor Steinmacher <igorsteinmacher@gmail.com> | Date:   Fri Aug 24 15:30:05 2018 -0700 |  |     Adding class B skeleton |    | * commit a70a8e9d3c5390e367028faf033f2a9ef03d2e91 (feature-foo) |/  Author: Igor Steinmacher <igorsteinmacher@gmail.com> |   Date:   Fri Aug 24 15:29:22 2018 -0700 |    |       Adding header of method foo() |  * commit 309b0d73ff9c2163591c9e96e307fe61b4c8f58a | Author: Igor Steinmacher <igorsteinmacher@gmail.com> | Date:   Fri Aug 24 15:27:16 2018 -0700 :.",
+          "user must provide a quick. interpretation of the commit tree. it can be a single paragrapjh or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "Try `git log --graph --all` to see the commit tree. Paste the result here and write a paragraph to provide an interpretation of what you found.",
+      "success": "✅ **Correct!**\n\nExcellent! Great interpretation of the commit tree.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T3": {
+      "title": "Differences In Branches",
+      "taskTitle": "Differences In Branches",
+      "desc": "Differences In Branches",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide differences between feature-foo and master. it can be a single paragrapjh or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "Choose an already existing branch and use `git diff BRANCH_NAME` to view the differences from a branch and the current branch. Summarize the difference from master to the other branch.",
+      "success": "✅ **Correct!**\n\nExcellent! You answered correctly!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T4": {
+      "title": "Merge Branch",
+      "taskTitle": "Merge Branch",
+      "desc": "Merge Branch",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "answer must be git checkout master git merge feature-foo or git merge feature-foo. it must just mention \"git merge feature-foo\"."
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "Write a command sequence to merge the branch that is not the master branch into `master`.",
+      "success": "✅ **Correct!**\n\nExcellent! The command sequence is just right for a good merge.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T5": {
+      "type": "llm-text-validation",
+      "title": "Math Branch",
+      "taskTitle": "Math Branch",
+      "desc": "Math Branch",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a command (or sequence) to (i) create a new branch called `math` (from the `master`) and (ii) change to this branch.",
+      "success": "✅ **Correct!**\n\nExcellent! Great job on switching to your new branch.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide git cli or terminal that creates a new branch called math and/or switching or checking out to 'math' branch"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T6": {
+      "title": "",
+      "taskTitle": "",
+      "desc": "Commit Changes to B.py",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "User must provide command or sequence to commit their changes ",
+          "Users commit command must have a message"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "Edit B.py adding the following source code below the content you have there.\n```\nSystem.out.println(\"I know math, look:\");\nSystem.out.println(2+2);\n```\n\nThen, write a command (or sequence) to commit your changes.",
+      "success": "✅ **Correct!**\n\nExcellent! You answered correctly!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T7": {
+      "type": "llm-text-validation",
+      "title": "Merge Math Into Master",
+      "taskTitle": "Merge Math Into Master",
+      "desc": "Merge Math Into Master",
+      "points": 1,
+      "xp": 1,
+      "accept": "Change back to the `master` branch and change B.java adding the following source code (commit your change to `master`):\n```\nSystem.out.println(\"hello world!\");\n```\n\nWrite a command sequence to merge the `math` branch into `master` and describe what happened.",
+      "success": "✅ **Correct!**\n\nExcellent! You described perfectly what happened on merge with math!\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must git merge math in their provided command. then also describe that a merge conflict occurred. When discussing the conflict; it can be a single paragrapjh or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict",
+          "do not reveal to the user in your feedback, do not reveal it is a merge conflict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T8": {
+      "type": "llm-text-validation",
+      "title": "Git Merge Abort I",
+      "taskTitle": "Git Merge Abort I",
+      "desc": "Git Merge Abort I",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a set of commands to abort the merge.",
+      "success": "✅ **Correct!**\n\nExcellent! You corrected showed how to abort a merge!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "users response must be git merge --abort"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T9": {
+      "type": "llm-text-validation",
+      "title": "Git Merge Abort II",
+      "taskTitle": "Git Merge Abort II",
+      "desc": "Git Merge Abort II",
+      "points": 1,
+      "xp": 1,
+      "accept": "Now repeat aborting the merge from the last task, but proceed with the manual merge (editing B.java). All implemented methods are needed. Explain your procedure.",
+      "success": "✅ **Correct!**\n\nExcellent! You got everything correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user's command must contain 'git merge math'. and explain a manual merge procedure of branch math. This explanation; it can be a single paragraph or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T10": {
+      "type": "llm-text-validation",
+      "title": "Branch Up To Date",
+      "taskTitle": "Branch Up To Date",
+      "desc": "Branch Up To Date",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a command (or set of commands) to proceed with the merge and make `master` branch up-to-date.",
+      "success": "✅ **Correct!**\n\nExcellent! Your command sequence to merge the math branch is Oll Korrect!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "Write a command (or set of commands) to proceed with the merge and make `master` branch up-to-date.",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide a git command or command sequence to merge math branch, it may or may not have a command for a conflict resolution."
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "Q3: Understanding OSS Projects and GitHub Basics",
+      "description": "Understanding OSS Projects and GitHub Basics",
+      "prerequisite": "Q2",
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Explore the issue tracker",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 1: Find the Issue Tracker\n\n**Objective:** The issue tracker is the hub for project discussions, bug reports, and feature requests. Your goal is to find the issue tracker within our GitHub repository.\n\n**Task:** Visit the GitHub repository in the link below and **COUNT** the number of open issues and provide that number in the comment box to complete the task.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Outcome:** This task will help you become familiar with how issues are reported, discussed, and tracked. Understanding the volume of discussions is crucial for grasping the project's activity level and areas that might need your contribution.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** issues in our project. \n\nNo worries, though! Mistakes are just stepping stones on the path to learning.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nEach issue represents a story, a problem to solve, or a feature to improve. Finding the correct number is just the start of understanding the broader narrative of our project.\n\nReady for another try? Your correct answer awaits just a click away!",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of issues in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nA new task has appeared in the issues tab.\n\nYour adventure awaits! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡 Hints\n\n**Hint 1:** Make sure you click on the tab called **\"Issues\"** at the top of the page.\n\n",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/b99abf76-785c-498f-b9cb-dc038c349de0",
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡 Hints\n\n**Hint 2:** Make sure you count the right number of Open issues. Enter the number of open issues in the comment box.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/a324ae1d-fa09-493a-a242-214ecc0b90f8",
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    },
+    "T2": {
+      "desc": "Explore the pull-request menu",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 2: Find the Pull Request Menu\n\n**Objective:** Pull requests are the heart of collaboration in a GitHub repository, allowing you to suggest changes and contribute directly. Your mission is to find the pull request menu within our GitHub repository and gauge the level of ongoing collaborations.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Task:** Go to the GitHub repository using the link below, find the number of **open** pull requests, and enter it in the comment box below.\n\n**Outcome:** Completing this task will deepen your understanding of how contributions are proposed, discussed, and integrated into the project. Recognizing the volume of open pull requests helps you see the project's dynamic nature and where you might contribute in the future.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the number you've provided doesn't match the current count of **OPEN** pull requests in our project.\n\nNo worries, though! Mistakes are part of the learning journey, and every misstep is an opportunity for growth.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nConsider this a bit of detective work 🕵️‍♂️.\n\nEvery open pull request is a potential contribution, waiting to enhance the project or fix an underlying issue. Identifying the correct number not only demonstrates your attentiveness but also helps you get acquainted with the contributions landscape of our project.\n\nReady to try again? The accurate count—and a chance to sharpen your project navigation skills—is just a click away!",
+      "success": "### 🌟 Congratulations! You Nailed It!\n\nYou've successfully identified the correct number of pull requests in our project, displaying keen attention to detail and dedication. As a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nKeep up the great work! Your journey through the quest is shaping up to be an exciting one. Each task completed is a step forward in your adventure. \n\nReady for the next challenge? More experiences and rewards await!\n\nYou will see a new task in your issues tab!\n\nYour adventure awaits! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡 Hints\n\n**Hint 1:** Look for a tab labeled **\"Pull requests\"** ✉️ at the top of the repository page.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/3fc17d16-03ea-49e8-910e-4ce3055e8be9",
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡 Hints\n\n**Hint 2:** Focus on counting only the **OPEN** pull requests listed there.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/baf54233-19c1-4dc5-8006-9c1974f24dd2",
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    },
+    "T3": {
+      "desc": "Explore the fork button",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 3: Locate the Fork Button \n\n**Objective:** Forking is a cornerstone of GitHub collaboration. It enables you to create a personal copy of a repository so you can experiment with changes without affecting the original project.\n\n**Task:** Go to the GitHub repository using the link below, locate the **Fork** button, and note where it's positioned.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Choose the option that best describes where the \"Fork\" button is located.**\n\nA) Bottom-left corner of the page\nB) Directly under the repository description\nC) Next to the \"Watch\" and \"Star\" buttons\nD) In the repository's \"Settings\" tab\n\n**Outcome:** By completing this task, you'll gain insight into how to initiate the process of forking a repository, a key step towards making personal contributions or testing changes independently. Understanding the forking mechanism is crucial for anyone looking to contribute to projects on GitHub actively.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt looks like the location you've selected for the fork button doesn't align with its typical placement in a GitHub repository.\n\nNo worries, though! Mistakes are simply steps on the path to mastery, and every attempt brings you closer to understanding.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nThis is a bit like a treasure hunt 🗺️.\n\nFinding the fork button is a fundamental skill for navigating GitHub and making your mark on projects. Correctly identifying its location ensures you're ready to start experimenting and contributing on your own terms.\n\nReady for another try? Your correct answer is just a decision away!\n\n**Please select the correct answer from the options below:**\n\nA) Bottom-left corner of the page\nB) Directly under the repository description\nC) Top-right corner of the page\nD) In the repository's \"Settings\" tab\n\n**Type** the letter in the comment box to complete this task.",
+      "success": "### 🌟 Congratulations! You've Got It Right!\n\nYou've correctly identified the fork button's location within a GitHub repository as the top-right corner of the page, showcasing your growing familiarity with GitHub's interface and tools for collaboration.\n\nAs a reward for your keen observation and learning skills, you've earned ${experiencePoints} experience points!\n\n>🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you need a total of **100 points to level up**, meaning you're just **${pointsRemaining} points away** from achieving that milestone.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nFantastic work! The path you're on is filled with learning and achievement. Each task you complete propels you further in your journey through the world of open-source collaboration.\n\nAre you ready to tackle the next challenge? More adventures and rewards are on the horizon!\n\nTo dive into your next task, look in the issues tab!\n\nThe adventure continues! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡Hints\n\n**Hint 1:**  Look for a button labeled \"Fork\" on the main page of the repository.",
+          "video": null,
+          "image": null,
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡Hints\n\n**Hint 2:** The Fork button is typically found in one of the **four corners** of the main repository page.",
+          "video": null,
+          "image": null,
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    },
+    "T4": {
+      "desc": "Explore the readme file",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 4: Locate the README File\n\n**Objective:** The README file serves as the welcoming guide and introduction to a project, providing essential information, instructions, and insights.\n\n**Task:** Go to the GitHub repository using the link below, find the **README** section, and identify which of the sections below is listed there.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Which of the following sections is within the README file:**\n\nA) Functionality\nB) Design\nC) Architecture\nD) Contributing\n\n**Outcome:** By completing this task, you'll gain an understanding of the project's goals, how it's structured, and what steps are needed to contribute effectively. The README file is crucial for any new contributor, as it often contains the first set of directions and project norms.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt seems the information you've shared from the README file doesn't quite match what we were looking for, or perhaps it was misunderstood.\n\nDon't fret, though! Each step, including the missteps, is part of the journey towards greater knowledge and proficiency.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nConsider this a chance to dive deeper 🤿.\n\nThe README file is packed with insights about the project, often hiding gems of information crucial for new contributors. By revisiting and reflecting on its content, you're not just completing a task but also building a foundation for meaningful contributions.\n\nReady to give it another go? The README file awaits with the details you need to move forward!\n\n**Please select the correct answer from the options below based on the sessions described in the README file:**\n\nA) Functionality\nB) Design\nC) Architecture\nD) Contributing\n\n**Type** the letter in the comment box to complete this task.",
+      "success": "### 🌟 Congratulations! You've Got It Right!\n\nYou've successfully identified a key piece of information or instruction from the README file, demonstrating your thorough attention to detail and commitment to understanding the project.\n\nAs a reward for your keen observation and learning skills, you've earned ${experiencePoints} experience points!\n\n>🌟 🌟 🌟\n\n🏆 **Current Progress:** You now have **${currentPoints} points**, edging closer to the next level. Remember, you're just **${pointsRemaining} points away** from leveling up!.\n\n🎯 **Quest Completion:** You now have ${completionRate}% completion rate, to successfully complete the entire quest, you need to reach an 100% completion rate. Every task you accomplish brings you closer to mastering the GitHub realm and unlocking new levels of collaboration and contribution.\n\n> 🌟 🌟 🌟\n\nFantastic work! The path you're on is filled with learning and achievement. Each task you complete propels you further in your journey through the world of open-source collaboration.\n\nAre you ready to tackle the next challenge? More adventures and rewards are on the horizon! \n\nThere will be a new task in your issues tab.\n\nThe adventure continues! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡Hints\n\n**Hint 1:**  The **README** contents are usually below the file listing on the main page.",
+          "video": null,
+          "image": null,
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡Hints\n\n**Hint 2:**  Look for the section heading that **matches** one of the answers.",
+          "video": null,
+          "image": null,
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    },
+    "T5": {
+      "desc": "Explore the contributors",
+      "points": 20,
+      "xp": 20,
+      "type": "general",
+      "ossRepository": "probot-test-org/test-repo",
+      "accept": "### 🎯 Task 5: Discover the Contributors \n\n**Objective:** Understanding who has contributed to a project can provide insights into the project's community and potentially whom to reach out to for collaboration or questions.\n\n**Task:** Go to the GitHub repository using the link below, locate the **number 1** contributor, and **TYPE** their username in the comment box. Do NOT include any symbols.\n\n🔗 [GitHub Repository: probot-test-org/test-repo](https://github.com/probot-test-org/test-repo)\n\n**Outcome:** This task will familiarize you with the collaborative nature of open-source projects on GitHub. Identifying contributors helps you understand the project's community size and diversity, offering a window into the people behind the project.\n\n**Help:** If you need help with this task, type \"help\" in the comment box to get hints, but it will cost you 5 points from your total score.",
+      "error": "### 🚨 Oops, That's Not Quite Right!\n\nIt seems the number of contributors you've mentioned doesn't align with the current roster of contributors to our project.\n\nBut remember, every error is a stepping stone towards greater understanding and skill.\n\nIf you need help, don't forget that you can type **\"help\"** to get hints to complete this task.\n\nThink of this as honing your analytical skills 🔍.\n\nEach contributor represents a unique contribution to the project, from code commits to documentation. Recognizing the breadth and depth of the community's engagement is crucial for appreciating the collective effort involved in open-source projects.\n\nAre you ready for another attempt? The correct number, and a deeper understanding of our project's community, is just a few clicks away!",
+      "success": "### 🌟 Congratulations! You've Reached a New Level!\n\nWith your latest achievement, you've accurately identified the number of contributors to our project, demonstrating not just your ability to navigate GitHub but also your appreciation for community collaboration.\n\nAs a reward for your sharp observation skills, you've earned **${experiencePoints} experience points!**\n\n> 🌟 🌟 🌟\n\n🏆 **Current Progress:** You've now accomplished a total of **${currentPoints} points**, achieving a remarkable milestone in your journey. This success is a testament to your dedication, learning, and contributions thus far.\n\n🎯 **Quest Completion:** You've successfully completed the tasks for this quest, leaving only the remaining quiz. This accomplishment signifies your mastery over the tasks at hand and your readiness to embark on new challenges and quests within the GitHub realm and beyond.\n\n> 🌟 🌟 🌟\n\nIncredible work! Your journey through this quest has been a tale of persistence, learning, and growth. Each task you've completed has not only contributed to your knowledge but has also paved the way for future adventures in open-source collaboration.\n\n**🚀 Ready for New Horizons:** With this quest behind you, new quests await, brimming with opportunities for exploration, learning, and making an impact.\n\nTo begin your next adventure, keep an eye out for the command or instructions that will introduce your next task. Your dedication and skills are invaluable assets on this journey of continuous learning and contribution.\n\nOnward to new quests and achievements! 🌟\n\n",
+      "hints": "💡**Hints Used:** You used **${hintsUsed} hint(s)**, and it cost ${pointLoss} points, you have **${currentPoints}** total points.",
+      "noHints": "💡**Hints Used:** No hints used, congrats on achieving this challenge by yourself.",
+      "detailedHints": [
+        {
+          "content": "### 💡Hints\n\n**Hint 1:**  The **contributors** can be found under the **\"Insights\"** tab which is usually between the \"Actions\" and \"Security\" tabs at the top of the page.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/2a2b1038-1b68-4a0f-b81b-9db420b0a8a2",
+          "sequence": 1,
+          "penalty": 5
+        },
+        {
+          "content": "### 💡Hints\n\n**Hint 2:**  In the **\"Insights\"** tab, find the **\"Contributors\"** section in the sidebar menu on the left.",
+          "video": null,
+          "image": "https://github.com/user-attachments/assets/9c1080c6-cd20-4b07-b94c-871ce6dde106",
+          "sequence": 2,
+          "penalty": 5
+        }
+      ]
+    },
+    "T6": {
+      "desc": "Quiz",
+      "points": 0,
+      "xp": 0,
+      "type": "general",
+      "accept": "### 🧠 Quest 1 Quiz \n Answer the following questions to test your knowledge of the GitHub contribution process.\n Note that you may navigate to issues and view your \"closed issues\" to view old tasks that may help you answer these questions! \n\n ### Question 1:\n **What is the primary purpose of the issue tracker in a GitHub repository?**\n \n A) To list all contributors to the project\n B) To track bug reports, feature requests, and project discussions\n C) To store documentation and project guidelines\n D) To manage pull requests and merges\n \n ### Question 2:\n **Which statement best describes a pull request on GitHub?**\n \n A) A way to propose changes to a repository, allowing for code review and discussion before integration\n B) A method of archiving issues and marking them as resolved\n C) A feature used for backing up repository data to a different server\n D) A section where repository settings and configurations are modified\n \n ### Question 3:\n **Why would you fork a repository on GitHub?**\n \n A) To permanently delete it from your account\n B) To merge two different repositories into one\n C) To create a personal copy where you can experiment and make changes without affecting the original\n D) To mark it as one of your favorite projects\n \n ### Question 4:\n **What information is typically found in a README file of a GitHub project?**\n \n A) The project's history and commit logs\n B) A guide on how to contribute, along with an overview of the project\n C) Personal information about the contributors\n D) All the issues that have ever been reported\n \n ### Question 5:\n **How can understanding who has contributed the most to a project be useful?**\n \n A) It ensures that you get paid for your contributions\n B) It prevents other people from making changes to your code\n C) It lets you change the project's license to your preference\n D It helps identify the project's most active users and potential people to reach out to for guidance\n ## Important: please provide answers in the format [x,x,x,x,x]\n\n Note that there is only one attempt allowed!\n",
+      "success": "Good Job!",
+      "error": "### Oops, That's Not Quite Right! Check if you have an answer for each question and if you are following the answer pattern: [X, X, X]"
+    }
+  },
+  "Q4": {
+    "metadata": {
+      "title": "Q4: Using GitHub",
+      "description": "Using GitHub",
+      "prerequisite": "Q3",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "Fork This Repo",
+      "taskTitle": "Fork This Repo",
+      "desc": "Fork This Repo",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "validate-fork-url",
+      "repositoryToBeStored": "igorsteinmacher/CS499-OSS",
+      "requireOwnership": true,
+      "allowForkOfFork": false,
+      "saveValidatedData": false,
+      "savedDataName": "llm_validated_response",
+      "accept": "The goal of this assignment is to put you in touch with the fork-pull request process, with an extra of dealing a little bit with Markdown. To learn more about Markdown [click here](https://guides.github.com/features/mastering-markdown/).\n\nFork the course repository (available [here](https://github.com/igorsteinmacher/CS499-OSS)). Provide the link to your fork:",
+      "success": "✅ **Correct!**\n\nExcellent! You forked the repo correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T2": {
+      "type": "validate-file-exists",
+      "title": "Your Personal Markdown",
+      "taskTitle": "Your Personal Markdown",
+      "desc": "Your Personal Markdown",
+      "points": 1,
+      "xp": 1,
+      "accept": "Into the folder called `students`, create a markdown file called LASTNAME_FIRSTNAME.md (please change LASTNAME_FIRSTNAME for your actual last and first names). ",
+      "success": "✅ **Correct!**\n\nExcellent! Great markdown file just for you.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "llm_validated_response",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": ".md",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T3": {
+      "type": "validate-file-content",
+      "title": "Your Paper Report",
+      "taskTitle": "Your Paper Report",
+      "desc": "Your Paper Report",
+      "points": 1,
+      "xp": 1,
+      "accept": "Into the folder called `students`, create a markdown file called LASTNAME_FIRSTNAME.md (please change LASTNAME_FIRSTNAME for your actual last and first names). \n\nUse markdown to write a report of the last paper you've read. You can structure your markdown the way you want, but the following information must be there:\n- Title\n- Venue (journal name/conference)\n- Number of pages\n- Link to the paper online\n\nCommit your file and push to your own GitHub repository (CS499-OSS).",
+      "success": "✅ **Correct!**\n\nExcellent! Great paper review.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    },
+    "T4": {
+      "title": "Pushing to GitHub",
+      "taskTitle": "Pushing to GitHub",
+      "desc": "Pushing to GitHub",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "validate-push",
+      "targetRepository": "igorsteinmacher/CS499-OSS",
+      "targetBranch": "main",
+      "requireOwnership": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "saveValidatedData": false,
+      "savedDataName": "llm_validated_response",
+      "accept": "Commit your file and push to your own GitHub repository (CS499-OSS).",
+      "success": "✅ **Correct!**\n\nExcellent! You pushed your changes correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T5": {
+      "title": "Pull Request",
+      "taskTitle": "Pull Request",
+      "desc": "Pull Request",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "validate-pr-url",
+      "targetRepository": "igorsteinmacher/CS499-OSS/",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOwnership": true,
+      "requireOpenState": false,
+      "saveValidatedData": false,
+      "savedDataName": "llm_validated_response",
+      "accept": "Create a pull request to the course repository. Your pull request needs to appear [here](https://github.com/igorsteinmacher/CS499-OSS/pulls).",
+      "success": "✅ **Correct!**\n\nExcellent! Your pull request has been validated.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    }
+  },
+  "Q5": {
+    "metadata": {
+      "title": "Q5: GitHub Repo",
+      "description": "GitHub Repo",
+      "prerequisite": "Q4",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "GitHub Repo",
+      "taskTitle": "GitHub Repo",
+      "desc": "GitHub Repo",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "validate-push",
+      "targetRepository": "igorsteinmacher/CS499-OSS",
+      "targetBranch": "main",
+      "requireOwnership": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "saveValidatedData": false,
+      "savedDataName": "llm_validated_response",
+      "accept": "# Assignment Overview\nIn this module, we are learning Git and GitHub. In this assignment, you will need to both link a local repo with a remote GitHub repo and create a repo on GitHub and clone it into your machine.\n\n### Procedure\n* Step 1. We will use the same git repository created on assignment A-2.1 (handson). If you have removed that folder from your machine, do not worry, download the file handson.zip Download handson.zip, unzip it and, using the command line, access the \"handson/\" directory. \n* Step 2. Create a new repository under your username on GitHub called handson. (http://github.com/<yourusername>/handson)\n* Step 3. Add your created github repo as the remote in the local machine (See GitHub docsLinks to an external site.)\n* Step 4. Make a  push to the remote repository (See GitHub docsLinks to an external site.)\n\n *** BE AWARE: You may face authentication problems... Searching for the solution is part of the assignment",
+      "success": "✅ **Correct!**\n\nExcellent! You pushed correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    }
+  },
+  "Q6": {
+    "metadata": {
+      "title": "Q6: AZ uni",
+      "description": "AZ uni",
+      "prerequisite": "Q5",
+      "type": "custom"
+    },
+    "T1": {
+      "title": "Universities in Arizona",
+      "taskTitle": "Universities in Arizona",
+      "desc": "Universities in Arizona",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must mention at least one univeristy in arizona, usa"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "Mention a universituy in arizona",
+      "success": "yes ",
+      "error": "no",
+      "answer": ""
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q0": {
+    "metadata": {
+      "title": "Q0: Introduction to Open Source",
+      "description": "Default description for Q0: Introduction to Open Source",
+      "prerequisite": null,
+      "type": "fixed"
+    }
+  },
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Default description for Q1: Understanding OSS Projects and GitHub Basics",
+      "prerequisite": {
+        "questId": "Q0",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q0: Introduction to Open Source first",
+        "minScore": 0,
+        "_id": "687e6f80c9dc7339577ce5a2"
+      },
+      "type": "fixed"
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Q2: Forking and Contributing to Repositories",
+      "description": "Default description for Q2: Forking and Contributing to Repositories",
+      "prerequisite": {
+        "questId": "Q1",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q1: Understanding OSS Projects and GitHub Basics first",
+        "minScore": 0,
+        "_id": "687e6f80c9dc7339577ce5a4"
+      },
+      "type": "fixed"
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "Q3: Creating Pull Requests and Code Reviews",
+      "description": "Default description for Q3: Creating Pull Requests and Code Reviews",
+      "prerequisite": {
+        "questId": "Q2",
+        "type": "completion",
+        "required": true,
+        "description": "Complete Q2: Forking and Contributing to Repositories first",
+        "minScore": 0,
+        "_id": "687e6f80c9dc7339577ce5a6"
+      },
+      "type": "fixed"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q0": {
+    "metadata": {
+      "title": "Q0: Introduction to Open Source",
+      "description": "Q0: Introduction to Open Source",
+      "prerequisite": null,
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Task description",
+      "points": 100,
+      "xp": 100,
+      "type": "general",
+      "accept": "Task description",
+      "success": "Task completed successfully!",
+      "error": "Incorrect answer, please try again.",
+      "answer": "a",
+      "hints": []
+    }
+  },
+  "6860a9f7233ec2d6f7451539": {
+    "metadata": {
+      "title": "ccc dvdv ",
+      "description": "ccc dvdv ",
+      "prerequisite": "Q0",
+      "type": "custom"
+    },
+    "T1": {
+      "desc": "Task description",
+      "points": 100,
+      "xp": 100,
+      "type": "general",
+      "accept": "Task description",
+      "success": "Task completed successfully!",
+      "error": "Incorrect answer, please try again.",
+      "answer": "a",
+      "hints": []
+    }
+  },
+  "Q1": {
+    "metadata": {
+      "title": "Q1: Understanding OSS Projects and GitHub Basics",
+      "description": "Q1: Understanding OSS Projects and GitHub Basics",
+      "prerequisite": "6860a9f7233ec2d6f7451539",
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Task description",
+      "points": 100,
+      "xp": 100,
+      "type": "general",
+      "accept": "Task description",
+      "success": "Task completed successfully!",
+      "error": "Incorrect answer, please try again.",
+      "answer": "a",
+      "hints": []
+    }
+  },
+  "Q2": {
+    "metadata": {
+      "title": "Q2: Forking and Contributing to Repositories",
+      "description": "Q2: Forking and Contributing to Repositories",
+      "prerequisite": "Q1",
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Task description",
+      "points": 100,
+      "xp": 100,
+      "type": "general",
+      "accept": "Task description",
+      "success": "Task completed successfully!",
+      "error": "Incorrect answer, please try again.",
+      "answer": "a",
+      "hints": []
+    }
+  },
+  "Q3": {
+    "metadata": {
+      "title": "Q3: Creating Pull Requests and Code Reviews",
+      "description": "Q3: Creating Pull Requests and Code Reviews",
+      "prerequisite": "Q2",
+      "type": "general"
+    },
+    "T1": {
+      "desc": "Task description",
+      "points": 100,
+      "xp": 100,
+      "type": "general",
+      "accept": "Task description",
+      "success": "Task completed successfully!",
+      "error": "Incorrect answer, please try again.",
+      "answer": "a",
+      "hints": []
+    }
+  }
+}

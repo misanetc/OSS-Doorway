@@ -1,0 +1,155 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "GitHub Actions workflow",
+      "description": "",
+      "prerequisite": null,
+      "type": "custom",
+      "groupId": "698024cbbaaaeb0e44466459-test-1770076742481"
+    },
+    "T1": {
+      "type": "validate-github-actions",
+      "title": "GitHub Actions workflow",
+      "taskTitle": "GitHub Actions workflow",
+      "desc": "GitHub Actions workflow",
+      "points": 20,
+      "xp": 20,
+      "accept": "Create a GitHub Actions workflow for Python CI/CD that automatically runs tests on push and pull request events.\n\n**Requirements:**\n- Create a file at `.github/workflows/main.yml` in your repository\n- The workflow should run tests automatically on push and pull request events\n- Use Python 3.8\n- Run unit tests using `python -m unittest discover -s tests`\n\n**How to Submit:**\n1. Create the `.github/workflows` directory in your repository (if it doesn't exist)\n2. Create a file called `main.yml` in that directory\n3. Add your workflow configuration\n4. Commit and push your changes\n5. Comment \"done\" or \"ready\" on this issue\n\nThe bot will validate your workflow configuration automatically!",
+      "success": "yes ye sye s",
+      "error": "no no no",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      },
+      "githubActionsValidation": {
+        "workflowFilePath": ".github/workflows/main.yml",
+        "question": "Create a GitHub Actions workflow for Python CI/CD that automatically runs tests on push and pull request events.\n\n**Requirements:**\n- Create a file at `.github/workflows/main.yml` in your repository\n- The workflow should run tests automatically on push and pull request events\n- Use Python 3.8\n- Run unit tests using `python -m unittest discover -s tests`\n\n**How to Submit:**\n1. Create the `.github/workflows` directory in your repository (if it doesn't exist)\n2. Create a file called `main.yml` in that directory\n3. Add your workflow configuration\n4. Commit and push your changes\n5. Comment \"done\" or \"ready\" on this issue\n\nThe bot will validate your workflow configuration automatically!",
+        "validationParameters": [
+          ".github/workflows/main.yml",
+          "Validation Parameters (one per line):",
+          "Workflow name must be 'Python application'",
+          "Must trigger on 'push'",
+          "Must trigger on 'pull_request'",
+          "Python version must be 3.8",
+          "Test command must be 'python -m unittest discover -s tests'",
+          "Must use actions/checkout@v3",
+          "Must use actions/setup-python@v4",
+          "Must run on ubuntu-latest"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true,
+        "waitForWorkflowCompletion": false,
+        "maxWaitTimeSeconds": 120
+      }
+    },
+    "T2": {
+      "title": "GitHub Actions workflow– must be complete",
+      "taskTitle": "GitHub Actions workflow– must be complete",
+      "desc": "GitHub Actions workflow– must be complete",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "validate-github-actions",
+      "githubActionsValidation": {
+        "workflowFilePath": ".github/workflows/main.yml",
+        "question": "Create a GitHub Actions workflow for Python CI/CD that automatically runs tests on push and pull request events.\n\n**Requirements:**\n- Create a file at `.github/workflows/main.yml` in your repository\n- The workflow should run tests automatically on push and pull request events\n- Use Python 3.8\n- Run unit tests using `python -m unittest discover -s tests`\n\n**How to Submit:**\n1. Create the `.github/workflows` directory in your repository (if it doesn't exist)\n2. Create a file called `main.yml` in that directory\n3. Add your workflow configuration\n4. Commit and push your changes\n5. Comment \"done\" or \"ready\" on this issue\n\nThe bot will validate your workflow configuration automatically!",
+        "validationParameters": [
+          "Workflow name must be 'Python application'",
+          "Must trigger on 'push'",
+          "Must trigger on 'pull_request'",
+          "Python version must be 3.8",
+          "Test command must be 'python -m unittest discover -s tests'",
+          "Must use actions/checkout@v3",
+          "Must use actions/setup-python@v4",
+          "Must run on ubuntu-latest"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true,
+        "waitForWorkflowCompletion": true,
+        "maxWaitTimeSeconds": 120
+      },
+      "accept": "Create a GitHub Actions workflow for Python CI/CD that automatically runs tests on push and pull request events.\n\n**Requirements:**\n- Create a file at `.github/workflows/main.yml` in your repository\n- The workflow should run tests automatically on push and pull request events\n- Use Python 3.8\n- Run unit tests using `python -m unittest discover -s tests`\n\n**How to Submit:**\n1. Create the `.github/workflows` directory in your repository (if it doesn't exist)\n2. Create a file called `main.yml` in that directory\n3. Add your workflow configuration\n4. Commit and push your changes\n5. Comment \"done\" or \"ready\" on this issue\n\nThe bot will validate your workflow configuration automatically!",
+      "success": "yes yes yes ",
+      "error": "no no no",
+      "answer": ""
+    }
+  }
+}

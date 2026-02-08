@@ -1,0 +1,370 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "A-4.1 - SW Requirements Concepts",
+      "description": "",
+      "prerequisite": null,
+      "type": "custom",
+      "sequenceNumber": 0,
+      "groupId": "68a770b8140b9c0174c13ce7-test"
+    },
+    "T1": {
+      "type": "llm-text-validation",
+      "title": "T1",
+      "taskTitle": "T1",
+      "desc": "T1",
+      "points": 1,
+      "xp": 1,
+      "accept": "The figure below highlights the challenges of software development projects and the varying perspectives of **different stakeholders on the system**. Why can solid requirement engineering avoid this situation?  \n\n<img src=\"https://github.com/user-attachments/assets/2917bcfc-00ed-4165-a12a-9bc50f419a9f\" alt=\"Software Requirements Concepts\" style=\"max-width: 100%; height: auto;\" />",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should demonstrate understanding of how clear requirements prevent project problems and stakeholder confusion or unclear requirements do the opposite"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T2": {
+      "type": "llm-text-validation",
+      "title": "T2",
+      "taskTitle": "T2",
+      "desc": "T2",
+      "points": 1,
+      "xp": 1,
+      "accept": "Requirements need to be **measurable** and **verifiable**. Why?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that measurable requirements allow for objective evaluation and testing, while verifiable requirements can be confirmed through evidence or testing"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T3": {
+      "type": "llm-text-validation",
+      "title": "T3",
+      "taskTitle": "T3",
+      "desc": "T3",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is the difference between **functional** and **non-functional** requirements?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should distinguish functional requirements (what the system does) from non-functional requirements (how well the system performs, quality attributes)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T4": {
+      "type": "llm-text-validation",
+      "title": "T4",
+      "taskTitle": "T4",
+      "desc": "T4",
+      "points": 1,
+      "xp": 1,
+      "accept": "What are the **three main types** of requirements?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should mention functional requirements, non-functional requirements, and constraints (or similar categorization)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T5": {
+      "type": "llm-text-validation",
+      "title": "T5",
+      "taskTitle": "T5",
+      "desc": "T5",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is a **use case** and how does it help in requirements engineering?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that use cases describe interactions between actors and the system to achieve specific goals, helping capture functional requirements"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T6": {
+      "type": "llm-text-validation",
+      "title": "T6",
+      "taskTitle": "T6",
+      "desc": "T6",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is the difference between **elicitation** and **analysis** in requirements engineering?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should distinguish elicitation (gathering requirements from stakeholders) from analysis (understanding, organizing, and refining requirements)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T7": {
+      "type": "llm-text-validation",
+      "title": "T7",
+      "taskTitle": "T7",
+      "desc": "T7",
+      "points": 1,
+      "xp": 1,
+      "accept": "What are **stakeholders** and why are they important in requirements engineering?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that stakeholders are people or organizations affected by the system and are important because they provide requirements and validate solutions"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T8": {
+      "type": "llm-text-validation",
+      "title": "T8",
+      "taskTitle": "T8",
+      "desc": "T8",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements traceability** and why is it important?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that traceability links requirements to their sources and implementation, helping track changes and ensure completeness"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T9": {
+      "type": "llm-text-validation",
+      "title": "T9",
+      "taskTitle": "T9",
+      "desc": "T9",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is the difference between **requirements** and **specifications**?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should distinguish requirements (what stakeholders need) from specifications (detailed technical descriptions of how to implement requirements)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T10": {
+      "type": "llm-text-validation",
+      "title": "T10",
+      "taskTitle": "T10",
+      "desc": "T10",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements validation** and when does it occur?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that validation ensures requirements are correct and complete, occurring throughout the development process"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T11": {
+      "type": "llm-text-validation",
+      "title": "T11",
+      "taskTitle": "T11",
+      "desc": "T11",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements management** and what activities does it include?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that requirements management includes tracking, controlling changes, maintaining traceability, and ensuring consistency"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T12": {
+      "type": "llm-text-validation",
+      "title": "T12",
+      "taskTitle": "T12",
+      "desc": "T12",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is the difference between **requirements** and **constraints**?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should distinguish requirements (what the system must do) from constraints (limitations on how the system can be built or operated)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T13": {
+      "type": "llm-text-validation",
+      "title": "T13",
+      "taskTitle": "T13",
+      "desc": "T13",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements prioritization** and why is it important?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that prioritization ranks requirements by importance, helping manage resources and make trade-off decisions"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T14": {
+      "type": "llm-text-validation",
+      "title": "T14",
+      "taskTitle": "T14",
+      "desc": "T14",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements change management** and why is it necessary?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that change management controls how requirements evolve, ensuring changes are properly evaluated and implemented"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T15": {
+      "type": "llm-text-validation",
+      "title": "T15",
+      "taskTitle": "T15",
+      "desc": "T15",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is the difference between **user requirements** and **system requirements**?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should distinguish user requirements (what users need) from system requirements (what the system must do to meet user needs)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T16": {
+      "type": "llm-text-validation",
+      "title": "T16",
+      "taskTitle": "T16",
+      "desc": "T16",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements engineering** and what are its main activities?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should explain that requirements engineering is the process of discovering, analyzing, documenting, and maintaining requirements, including elicitation, analysis, specification, and validation"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T17": {
+      "type": "llm-text-validation",
+      "title": "T17",
+      "taskTitle": "T17",
+      "desc": "T17",
+      "points": 1,
+      "xp": 1,
+      "accept": "What is **requirements verification** and how does it differ from validation?",
+      "success": "✅ **Correct!**\n\nExcellent! You've answered correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.\n\n**Hint:** Think carefully about the options.\n\nGreat contribution! 📋",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "Answer should distinguish verification (ensuring requirements are correctly implemented) from validation (ensuring requirements meet stakeholder needs)"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      }
+    },
+    "T18": {
+      "type": "collect-info",
+      "title": "T18",
+      "taskTitle": "T18",
+      "desc": "T18",
+      "points": 1,
+      "xp": 1,
+      "accept": "**Reflection:** What did you learn from this activity about requirements engineering?\n\n![Image](https://github.com/user-attachments/assets/74d03950-fc43-4faa-9224-bddb2139e437)\n\n\"Desperation creates inspiration.\"",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 1\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T19": {
+      "type": "collect-info",
+      "title": "T19",
+      "taskTitle": "T19",
+      "desc": "T19",
+      "points": 1,
+      "xp": 1,
+      "accept": "**Final Reflection:** How will you apply what you learned about requirements engineering in future projects?\n\n![Image](https://github.com/user-attachments/assets/74d03950-fc43-4faa-9224-bddb2139e437)\n\n\"Desperation creates inspiration.\"",
+      "success": "✅ **Information Collected!**\n\nThank you for providing the requested information!\n\n**What you learned:** Information sharing is an important part of collaborative work.\n\n**Points earned:** 1\n\nGreat contribution! 📋",
+      "error": "❌ **No Response Detected**\n\nIt looks like you haven't provided any information yet.\n\n**Please:** Type your response in the comment box below.",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    }
+  }
+}

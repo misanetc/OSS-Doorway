@@ -1,0 +1,32 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "zcddzc",
+      "description": "dcdcdz ",
+      "prerequisite": null,
+      "type": "custom",
+      "groupId": "68a770b8140b9c0174c13ce7-test-1758636828394"
+    },
+    "T1": {
+      "title": "adcdc",
+      "taskTitle": "adcdc",
+      "desc": "adcdc",
+      "points": 20,
+      "xp": 20,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "accept": "adcdxc",
+      "success": " sdc ",
+      "error": "zx zx ",
+      "answer": ""
+    }
+  }
+}

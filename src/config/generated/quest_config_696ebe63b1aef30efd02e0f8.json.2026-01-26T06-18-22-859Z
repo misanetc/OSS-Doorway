@@ -1,0 +1,648 @@
+{
+  "map_repo_link": "https://raw.githubusercontent.com/caiton1/OSS-Doorway/main/map",
+  "Q1": {
+    "metadata": {
+      "title": "Dealing With Git",
+      "description": "Dealing With Git",
+      "prerequisite": null,
+      "type": "custom",
+      "questTitle": "Dealing With Git"
+    },
+    "T1": {
+      "type": "llm-text-validation",
+      "title": "Branches In This Repository ",
+      "taskTitle": "Branches In This Repository ",
+      "desc": "Branches In This Repository ",
+      "points": 1,
+      "xp": 1,
+      "accept": "To conduct this, you will have to download [handson.zip](https://github.com/igorsteinmacher/CS499-OSS/blob/main/assignments/handson.zip) and unzip it in your local machine. Note: handson folder is a git repository.\n\nList all the branches in this repository and, for each branch, list the commits.\n\n    - Use `git branch` to list the branches in this repository.\n    - Use `git checkout` to explore each branch.\n    - Use `git log --decorate` to explore the structure of commits.",
+      "success": "✅ **Correct!**\n\nExcellent! You got all the branches and listed the commits correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "the answer should be in line with Branches: 1. main branch (current branch, also on origin/main) c7ae7e6 - Adding class B skeleton aa1fd60 - Adding class A skeleton 2. feature-foo branch efb47b7 - Adding header for method foo aa1fd60 - Adding class A skeleton",
+          "they must do two things; mention the both main and feature-foo branches, and also two commits for each"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T2": {
+      "title": "Commit Tree",
+      "taskTitle": "Commit Tree",
+      "desc": "Commit Tree",
+      "points": 1,
+      "xp": 1,
+      "hints": [],
+      "detailedHints": [],
+      "type": "llm-text-validation",
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user should post this commit tree; * commit c7ae7e6544f1c6637463becf5777e517583ee355 | Author: Igor F Steinmacher <igorsteinmacher@gmail.com> | Date:   Wed Jan 21 13:51:10 2026 -0700 |  |     Adding class B skeleton |    | * commit efb47b71a8d3759be538ad51fcdc4733b8c0b7e0 |/  Author: Igor F Steinmacher <igorsteinmacher@gmail.com> |   Date:   Wed Jan 21 13:50:39 2026 -0700 |    |       Adding header for method foo |  * commit aa1fd60b4ab32e43e6a74c961003157504cebc48   Author: Igor F Steinmacher <igorsteinmacher@gmail.com>   Date:   Wed Jan 21 13:50:05 2026 -0700          Adding class A skeleton",
+          "user must provide a quick. interpretation of the commit tree. it can be a single paragrapjh or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "accept": "Try `git log --graph --all` to see the commit tree. Paste the result here and write a paragraph to provide an interpretation of what you found.",
+      "success": "✅ **Correct!**\n\nExcellent! Great interpretation of the commit tree.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": ""
+    },
+    "T3": {
+      "type": "llm-text-validation",
+      "title": "Differences In Branches",
+      "taskTitle": "Differences In Branches",
+      "desc": "Differences In Branches",
+      "points": 1,
+      "xp": 1,
+      "accept": "Choose an already existing branch and use `git diff BRANCH_NAME` to view the differences from a branch and the current branch. Summarize the difference from main to the other branch.",
+      "success": "✅ **Correct!**\n\nExcellent! You answered correctly!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide differences between feature-foo and main branches. it can be a single paragrapjh or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T4": {
+      "type": "llm-text-validation",
+      "title": "Merge Branch",
+      "taskTitle": "Merge Branch",
+      "desc": "Merge Branch",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a command sequence to merge the branch that is not the main branch into `main`.",
+      "success": "✅ **Correct!**\n\nExcellent! The command sequence is just right for a good merge.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "answer must be git checkout main git merge feature-foo or git merge feature-foo. it must just mention \"git merge feature-foo\"."
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T5": {
+      "type": "llm-text-validation",
+      "title": "Math Branch",
+      "taskTitle": "Math Branch",
+      "desc": "Math Branch",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a command (or sequence) to (i) create a new branch called `math` (from the `main`) and (ii) change to this branch.",
+      "success": "✅ **Correct!**\n\nExcellent! Great job on switching to your new branch.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide git cli or terminal that creates a new branch called math and/or switching or checking out to 'math' branch"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T6": {
+      "type": "llm-text-validation",
+      "title": "Commit Changes to B.py",
+      "taskTitle": "Commit Changes to B.py",
+      "desc": "Commit Changes to B.py",
+      "points": 1,
+      "xp": 1,
+      "accept": "Edit B.py adding the following source code below the content you have there.\n```\n    def print_new(this):\n        print(\"I know math, look:\")\n        print(2+2)\n```\n\nThen, write a command (or sequence) to commit your changes.",
+      "success": "✅ **Correct!**\n\nExcellent! You answered correctly!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "User must provide command or sequence to commit their changes ",
+          "Users commit command must have a message"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T7": {
+      "type": "llm-text-validation",
+      "title": "Merge Math Into Main",
+      "taskTitle": "Merge Math Into Main",
+      "desc": "Merge Math Into Main",
+      "points": 1,
+      "xp": 1,
+      "accept": "Change back to the `main` branch and change B.py adding the following source code (commit your change to `main`):\n```\n    def print_hello(this):\n        print(\"hello world!\");\n```\n\nWrite a command sequence to merge the `math` branch into `main` and describe what happened.\n\n**WARNING: DO NOT ATTEMPT TO FIX THE PROBLEM**",
+      "success": "✅ **Correct!**\n\nExcellent! You described perfectly what happened on merge with math!\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must git merge math in their provided command. then also describe that a merge conflict occurred. When discussing the conflict; it can be a single paragrapjh or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict",
+          "do not reveal to the user in your feedback that a conflict would occur. do not reveal it is a merge conflict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    },
+    "T8": {
+      "type": "llm-text-validation",
+      "title": "Git Merge Abort I",
+      "taskTitle": "Git Merge Abort I",
+      "desc": "Git Merge Abort I",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a set of commands to abort the merge.",
+      "success": "✅ **Correct!**\n\nExcellent! You corrected showed how to abort a merge!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "users response must be git merge --abort"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    },
+    "T9": {
+      "type": "llm-text-validation",
+      "title": "Git Merge Abort II",
+      "taskTitle": "Git Merge Abort II",
+      "desc": "Git Merge Abort II",
+      "points": 1,
+      "xp": 1,
+      "accept": "Now repeat aborting the merge from the last task, but proceed with the manual merge (editing B.py). All implemented methods are needed. Explain your procedure.",
+      "success": "✅ **Correct!**\n\nExcellent! You got everything correctly.\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user's command must contain 'git merge math'. and explain a manual merge procedure of branch math. This explanation; it can be a single paragraph or more, vague or broad, be lenient. they are correct as long as it is not wrong. do not be strict"
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": ""
+    },
+    "T10": {
+      "type": "llm-text-validation",
+      "title": "Branch Up To Date",
+      "taskTitle": "Branch Up To Date",
+      "desc": "Branch Up To Date",
+      "points": 1,
+      "xp": 1,
+      "accept": "Write a command (or set of commands) to proceed with the merge and make `main` branch up-to-date.",
+      "success": "✅ **Correct!**\n\nExcellent! Your command sequence to merge the math branch is Oll Korrect!\n\n**Points earned:** 1",
+      "error": "❌ **Incorrect Answer**\n\nThat's not the right answer. Please review the question and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "Write a command (or set of commands) to proceed with the merge and make `main` branch up-to-date.",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [
+          "user must provide a git command or command sequence to merge main branch, it may or may not have a command for a conflict resolution."
+        ],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      }
+    }
+  }
+}
