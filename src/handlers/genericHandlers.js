@@ -3856,11 +3856,86 @@ export async function handleIterativeCodeReview(user_data, user, context, ossRep
     
     // Check iteration limit
     if (taskState.iteration >= maxIterations) {
-      return [
-        response.error +
-          `\n\n❌ **Maximum iterations reached**: You've reached the maximum of ${maxIterations} review attempts.\n\nPlease review the feedback from previous iterations and consult with your instructor if needed.`,
-        false
-      ];
+      // Complete the task and close the issue even though not perfect
+      taskState.status = 'completed_with_max_iterations';
+      await completeTask(user_data, quest, task, context, db);
+      console.log(`[handleIterativeCodeReview] Task ${quest}${task} completed with max iterations`);
+      
+      // Get original issue number and repo info
+      const originalIssueNumber = taskState.originalIssueNumber || user_data.accepted?.[quest]?.[task]?.issueNum || selectedIssue;
+      const { owner, repo } = context.repo();
+      
+      // Explicitly close the original issue if we have the number
+      if (originalIssueNumber && originalIssueNumber !== taskState.prInfo?.prNumber) {
+        try {
+          await context.octokit.rest.issues.update({
+            owner: owner,
+            repo: repo,
+            issue_number: originalIssueNumber,
+            state: "closed",
+          });
+          console.log(`[handleIterativeCodeReview] ✅ Closed original issue #${originalIssueNumber}`);
+        } catch (error) {
+          console.warn(`[handleIterativeCodeReview] ⚠️ Failed to close issue #${originalIssueNumber}:`, error.message);
+        }
+      }
+      
+      // Generate next task link
+      let nextTaskLink = `[all issues](https://github.com/${owner}/${repo}/issues)`;
+      try {
+        const questConfig = await getQuestConfigForUser(user_data);
+        const allQuests = Object.keys(questConfig).filter(q => q !== 'map_repo_link' && q !== 'metadata');
+        const currentQuestIndex = allQuests.indexOf(quest);
+        if (currentQuestIndex !== -1) {
+          const currentQuestTasks = Object.keys(questConfig[quest] || {}).filter(t => t !== 'metadata');
+          const currentTaskIndex = currentQuestTasks.indexOf(task);
+          if (currentTaskIndex !== -1) {
+            // Check if there's a next task in current quest
+            if (currentTaskIndex < currentQuestTasks.length - 1) {
+              const nextTask = currentQuestTasks[currentTaskIndex + 1];
+              if (user_data.accepted?.[quest]?.[nextTask]?.issueNum) {
+                const nextTaskIssueNum = user_data.accepted[quest][nextTask].issueNum;
+                nextTaskLink = `[next task (#${nextTaskIssueNum})](https://github.com/${owner}/${repo}/issues/${nextTaskIssueNum})`;
+              }
+            } else if (currentQuestIndex < allQuests.length - 1) {
+              // Check if there's a next quest
+              const nextQuest = allQuests[currentQuestIndex + 1];
+              const nextQuestFirstTask = Object.keys(questConfig[nextQuest] || {}).filter(t => t !== 'metadata')[0];
+              if (nextQuestFirstTask && user_data.accepted?.[nextQuest]?.[nextQuestFirstTask]?.issueNum) {
+                const nextQuestTaskIssueNum = user_data.accepted[nextQuest][nextQuestFirstTask].issueNum;
+                nextTaskLink = `[next quest (#${nextQuestTaskIssueNum})](https://github.com/${owner}/${repo}/issues/${nextQuestTaskIssueNum})`;
+              }
+            }
+          }
+        }
+      } catch (navError) {
+        console.warn(`[handleIterativeCodeReview] Error generating next task link:`, navError.message);
+      }
+      
+      const maxIterMsg = `✅ **Task Completed!**\n\n⚠️ **Maximum iterations reached**: You've completed ${maxIterations} review cycles. While your code didn't fully meet all requirements, you've made progress and the task is now complete.\n\n**Feedback from last iteration:**\n${taskState.reviewHistory.length > 0 ? taskState.reviewHistory[taskState.reviewHistory.length - 1]?.feedback || 'See previous comments' : 'See previous comments'}\n\n**Points/XP awarded for your effort!**\n\n**Next Steps:**\n- Review the feedback from all iterations to understand what could be improved\n- Continue to ${nextTaskLink}\n- Check your progress in the README\n\nKeep learning and improving! 🚀`;
+      
+      // Post to PR if PR-based task
+      if (taskState.prInfo && config.commentOnPR) {
+        await commentOnPR(context, taskState.prInfo.owner, taskState.prInfo.repo, taskState.prInfo.prNumber, maxIterMsg);
+        console.log(`[handleIterativeCodeReview] ✅ Posted max iterations message to PR #${taskState.prInfo.prNumber}`);
+      }
+      
+      // Post message to original issue
+      if (originalIssueNumber && originalIssueNumber !== taskState.prInfo?.prNumber) {
+        try {
+          await context.octokit.rest.issues.createComment({
+            owner: owner,
+            repo: repo,
+            issue_number: originalIssueNumber,
+            body: maxIterMsg,
+          });
+          console.log(`[handleIterativeCodeReview] ✅ Posted completion message to issue #${originalIssueNumber}`);
+        } catch (error) {
+          console.warn(`[handleIterativeCodeReview] ⚠️ Failed to post message to issue #${originalIssueNumber}:`, error.message);
+        }
+      }
+      
+      return [response.success, true];
     }
     
     // Increment iteration count
@@ -4044,21 +4119,24 @@ Review the CURRENT code above and determine if it meets ALL requirements and cri
 **RESPONSE FORMAT:**
 - If the code meets ALL requirements: Respond with "1|APPROVED" (or just "1" if no additional feedback needed)
 - If the code does NOT meet all requirements: Respond with "0|<constructive feedback>"
-  - Format feedback as a BULLETED LIST of actionable items
-  - Each item should be a specific, actionable step the student can take
-  - Be specific about what's missing or incorrect IN THE CURRENT CODE
-  - Provide clear, step-by-step guidance
-  - Be educational and constructive
+  - Format feedback as a BULLETED LIST of SPECIFIC code issues
+  - Be SPECIFIC and reference actual code patterns, lines, functions, or conditions
+  - Point to direct parts of the code with concrete examples
+  - List ALL issues found, not just a summary
+  - Use format: "function_name() can crash when..." or "if (condition): is wrong because..." or "Line with X can fail on Y"
+  - Reference actual code snippets when possible
+  - Be direct and technical - point to exact problems
   - Do NOT provide the complete solution
   - ALWAYS include feedback when rejecting (never return just "0" without explanation)
-  - Do NOT say "as per previous feedback" - only mention what you see wrong in the CURRENT code
-  - Example format: "0|- Check for null pointer validation in both functions\\n- Ensure trailing characters are properly rejected\\n- Add validation for invalid input formats"
+  - Example format: "0|- if (index <= len(num_string)): is basically always true\\n- mantissa() can crash when there is no dot\\n- characteristic() can crash on strings like \\".5\\"\\n- Function doesn't handle None input\\n- Loop at line X can cause index out of bounds"
 
 **FEEDBACK FORMAT REQUIREMENTS:**
 - Use bullet points (start each item with "-")
-- Each bullet should be a single, actionable item
-- Be concise but specific
-- Focus on what needs to be fixed, not how to fix it
+- Each bullet should reference SPECIFIC code (function names, conditions, variables, etc.)
+- Be direct and technical - "function_name() does X wrong" not "check your function"
+- Reference actual code patterns: "if (x > 0):", "while (index < len):", "result[i]", etc.
+- Be concrete: "characteristic() crashes on '.5'" not "handle edge cases"
+- List ALL specific issues, not just general advice
 
 Your response:`;
     

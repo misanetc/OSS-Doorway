@@ -811,7 +811,12 @@ async function isClassAdmin(context, org, username) {
     const { repo } = context.repo();
     
     // Connect to management database to check admin status
-    const managementDbUri = process.env.OSS_DOORWAY_DB_URI || "mongodb+srv://jadyn:290794@gamification.nwes9ze.mongodb.net/management?retryWrites=true&w=majority&appName=gamification";
+    // SECURITY: Never hardcode credentials. Always use environment variables.
+    if (!process.env.OSS_DOORWAY_DB_URI) {
+      console.error('[isClassAdmin] Error: OSS_DOORWAY_DB_URI environment variable is required');
+      return false;
+    }
+    const managementDbUri = process.env.OSS_DOORWAY_DB_URI;
     const managementDbName = "management"; // Hardcoded to ensure correct database
     
     console.log(`[isClassAdmin] Connecting to management database: ${managementDbName}`);
@@ -835,50 +840,61 @@ async function isClassAdmin(context, org, username) {
     try {
       // Query the groups collection to find the group that contains this repository
       // Repository names follow the pattern: username-classname
+      // Handle multi-part usernames by trying different group name possibilities
       console.log(`[isClassAdmin] Extracting group name from repo: ${repo}`);
-      const groupName = extractGroupNameFromRepo(repo);
+      const possibleGroupNames = generatePossibleGroupNames(repo);
       
-      if (!groupName) {
+      if (possibleGroupNames.length === 0) {
         console.log(`[isClassAdmin] Could not extract group name from repo: ${repo}`);
         return false;
       }
       
-      console.log(`[isClassAdmin] Extracted group name: ${groupName}`);
-      console.log(`[isClassAdmin] Looking for group: ${groupName}`);
+      console.log(`[isClassAdmin] Trying ${possibleGroupNames.length} possible group name(s): ${possibleGroupNames.join(', ')}`);
       
       // Query the groups collection for this group (case-insensitive)
       const groupsCollection = managementConnection.db.collection('groups');
+      let group = null;
       
-      // First try exact match
-      let group = await groupsCollection.findOne({ groupName: groupName });
-      
-      // If not found, try case-insensitive search
-      if (!group) {
-        console.log(`[isClassAdmin] Exact match not found for: ${groupName}, trying case-insensitive search...`);
-        group = await groupsCollection.findOne({ 
-          groupName: { $regex: new RegExp(`^${groupName}$`, 'i') }
-        });
-      }
-      
-      // If still not found, try searching for variations with spaces instead of hyphens
-      if (!group) {
-        console.log(`[isClassAdmin] Case-insensitive search failed, trying space variations...`);
-        const spaceVariations = generateGroupNameVariations(groupName);
+      // Try each possible group name
+      let matchedGroupName = null;
+      for (const groupName of possibleGroupNames) {
+        console.log(`[isClassAdmin] Looking for group: ${groupName}`);
         
-        for (const variation of spaceVariations) {
-          console.log(`[isClassAdmin] Trying variation: "${variation}"`);
+        // First try exact match
+        group = await groupsCollection.findOne({ groupName: groupName });
+        
+        // If not found, try case-insensitive search
+        if (!group) {
           group = await groupsCollection.findOne({ 
-            groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
+            groupName: { $regex: new RegExp(`^${escapeRegex(groupName)}$`, 'i') }
           });
-          if (group) {
-            console.log(`[isClassAdmin] Found group with variation: "${variation}"`);
-            break;
+        }
+        
+        // If still not found, try searching for variations with spaces instead of hyphens
+        if (!group) {
+          const spaceVariations = generateGroupNameVariations(groupName);
+          
+          for (const variation of spaceVariations) {
+            group = await groupsCollection.findOne({ 
+              groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
+            });
+            if (group) {
+              console.log(`[isClassAdmin] Found group with variation: "${variation}"`);
+              break;
+            }
           }
+        }
+        
+        // If we found a group, store the matched name and stop trying other possibilities
+        if (group) {
+          matchedGroupName = groupName;
+          console.log(`[isClassAdmin] Found group: ${group.groupName} (matched from: ${groupName})`);
+          break;
         }
       }
       
       if (!group) {
-        console.log(`[isClassAdmin] Group not found: ${groupName} (all search variations failed)`);
+        console.log(`[isClassAdmin] Group not found for repo: ${repo} (tried: ${possibleGroupNames.join(', ')})`);
         return false;
       }
       
@@ -893,12 +909,12 @@ async function isClassAdmin(context, org, username) {
         );
         
         if (isAdminUser) {
-          console.log(`[isClassAdmin] User ${username} is an admin for group ${groupName}`);
+          console.log(`[isClassAdmin] User ${username} is an admin for group ${group.groupName}`);
           return true;
         }
       }
       
-      console.log(`[isClassAdmin] User ${username} is not an admin for group ${groupName}`);
+      console.log(`[isClassAdmin] User ${username} is not an admin for group ${group.groupName}`);
       return false;
       
     } catch (dbError) {
@@ -927,7 +943,12 @@ async function getClassAdmins(context) {
   try {
     const { repo } = context.repo();
     
-    const managementDbUri = process.env.OSS_DOORWAY_DB_URI || "mongodb+srv://jadyn:290794@gamification.nwes9ze.mongodb.net/management?retryWrites=true&w=majority&appName=gamification";
+    // SECURITY: Never hardcode credentials. Always use environment variables.
+    if (!process.env.OSS_DOORWAY_DB_URI) {
+      console.error('[isClassAdmin] Error: OSS_DOORWAY_DB_URI environment variable is required');
+      return false;
+    }
+    const managementDbUri = process.env.OSS_DOORWAY_DB_URI;
     const managementDbName = "management";
     
     console.log(`[getClassAdmins] Connecting to management database for repo: ${repo}`);
@@ -943,40 +964,51 @@ async function getClassAdmins(context) {
     });
     
     try {
-      const groupName = extractGroupNameFromRepo(repo);
+      // Handle multi-part usernames by trying different group name possibilities
+      const possibleGroupNames = generatePossibleGroupNames(repo);
       
-      if (!groupName) {
+      if (possibleGroupNames.length === 0) {
         console.log(`[getClassAdmins] Could not extract group name from repo: ${repo}`);
         return [];
       }
       
-      console.log(`[getClassAdmins] Extracted group name: ${groupName}`);
+      console.log(`[getClassAdmins] Trying ${possibleGroupNames.length} possible group name(s): ${possibleGroupNames.join(', ')}`);
       
       const groupsCollection = managementConnection.db.collection('groups');
+      let group = null;
       
-      // Try exact match first
-      let group = await groupsCollection.findOne({ groupName: groupName });
-      
-      // Try case-insensitive search
-      if (!group) {
-        group = await groupsCollection.findOne({ 
-          groupName: { $regex: new RegExp(`^${groupName}$`, 'i') }
-        });
-      }
-      
-      // Try space variations
-      if (!group) {
-        const spaceVariations = generateGroupNameVariations(groupName);
-        for (const variation of spaceVariations) {
+      // Try each possible group name
+      for (const groupName of possibleGroupNames) {
+        // Try exact match first
+        group = await groupsCollection.findOne({ groupName: groupName });
+        
+        // Try case-insensitive search
+        if (!group) {
           group = await groupsCollection.findOne({ 
-            groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
+            groupName: { $regex: new RegExp(`^${escapeRegex(groupName)}$`, 'i') }
           });
-          if (group) break;
+        }
+        
+        // Try space variations
+        if (!group) {
+          const spaceVariations = generateGroupNameVariations(groupName);
+          for (const variation of spaceVariations) {
+            group = await groupsCollection.findOne({ 
+              groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
+            });
+            if (group) break;
+          }
+        }
+        
+        // If we found a group, stop trying other possibilities
+        if (group) {
+          console.log(`[getClassAdmins] Found group: ${group.groupName} (matched from: ${groupName})`);
+          break;
         }
       }
       
       if (!group || !group.admins || !Array.isArray(group.admins)) {
-        console.log(`[getClassAdmins] No group or admins found for: ${groupName}`);
+        console.log(`[getClassAdmins] No group or admins found for repo: ${repo} (tried: ${possibleGroupNames.join(', ')})`);
         return [];
       }
       
@@ -1073,6 +1105,25 @@ function extractGroupNameFromRepo(repoName) {
   // Remove the username (first part) and join the rest as the group name
   const groupName = parts.slice(1).join('-');
   return groupName;
+}
+
+// Helper function to generate all possible group names from a repository name
+// Handles multi-part usernames (e.g., "Asa-Henry-open-source-software-dev" -> tries "Henry-open-source-software-dev", "open-source-software-dev", etc.)
+function generatePossibleGroupNames(repoName) {
+  const parts = repoName.split('-');
+  
+  if (parts.length < 2) {
+    return [];
+  }
+  
+  const possibleNames = [];
+  // Try removing 1, 2, 3, ... parts from the beginning
+  // This handles cases where username is multi-part (e.g., "Asa-Henry")
+  for (let i = 1; i < parts.length; i++) {
+    possibleNames.push(parts.slice(i).join('-'));
+  }
+  
+  return possibleNames;
 }
 
 // Helper function to generate variations of group names (hyphens vs spaces)

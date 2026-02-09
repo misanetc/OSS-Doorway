@@ -11,8 +11,8 @@
 
 ### ❌ **TARGET FILE NOT FOUND**
 The specific quest config file `quest_config_repo_lbjvk_slept_1756047481439_x2ng4vzv5.json` was **NOT FOUND** in:
-- ✅ TEST database (mongodb+srv://cna93:gamification@gamification.nwes9ze.mongodb.net/test)
-- ✅ GAMIFICATION-MANAGEMENT database (mongodb+srv://jadyn:290794@gamification.nwes9ze.mongodb.net/gamification-management)
+- ✅ TEST database (connection string from environment variables)
+- ✅ GAMIFICATION-MANAGEMENT database (connection string from environment variables)
 - ✅ Local file system (`./src/config/generated/`)
 
 ### 🔍 **WHAT WAS SEARCHED**
