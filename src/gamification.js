@@ -2586,7 +2586,7 @@ async function displayQuests(user_data, context) {
   var completed = "";
   var response = ``;
 
-  if (user_data.current !== undefined) {
+  if (user_data.current != null) {
     task = user_data.current.task;
     quest = user_data.current.quest;
   }
@@ -3821,7 +3821,10 @@ async function markAsCompleted(context, org, db) {
       if (taskIndex === tasks.length - 1) {
 //         console.log(`🎯 [markAsCompleted] Last task completed, completing quest ${currentQuest}`);
         await completeQuest(userDocument.user_data, currentQuest, context);
-        userDocument.user_data.current = null;
+        // completeQuest -> acceptQuest sets current to next quest; don't overwrite it
+        if (!userDocument.user_data.current) {
+          console.log(`🎯 [markAsCompleted] All quests complete, no next quest`);
+        }
       } else {
         // Move to next task and maintain task buffer
         const nextTask = tasks[taskIndex + 1];
@@ -3976,7 +3979,10 @@ async function bypassSpecificTask(user_data, taskId, context, db) {
     // Check if quest is now complete
     if (completedTasks.length === allTasks.length) {
       await completeQuest(user_data, questId, context);
-      user_data.current = null;
+      // completeQuest -> acceptQuest sets current to next quest; don't overwrite it
+      if (!user_data.current) {
+        console.log(`🔓 [bypassSpecificTask] All quests complete, no next quest`);
+      }
     } else {
       // Find next uncompleted task - check both accepted and completed objects
       const nextTask = allTasks.find(t => {
@@ -4133,16 +4139,45 @@ async function bypassAllTasks(user_data, context, db) {
       }
     }
     
-    // Complete the current quest
-    await completeQuest(user_data, questId, context);
+    // Complete the current quest (this will accept the next quest if there is one)
+    await completeQuest(user_data, questId, context, db);
     
     // Award all points and XP
     user_data.points += totalPoints;
     user_data.xp += totalXP;
     user_data.completion = calculateOverallCompletion(user_data, questConfig);
-    user_data.current = null; // No current task since everything is complete
     
-    // Close all open issues in the repository
+    // completeQuest -> acceptQuest already sets user_data.current to the next quest's T1
+    // and creates the issue environments. Only set it manually if completeQuest didn't.
+    if (user_data.current) {
+      console.log(`🔓 [bypassAllTasks] completeQuest advanced current to ${user_data.current.quest}.${user_data.current.task}`);
+    } else {
+      // completeQuest didn't set current (e.g. no next quest exists) — try to set it manually
+      try {
+        const allQuests = Object.keys(questConfig)
+          .filter(q => q.startsWith('Q') && questConfig[q] && typeof questConfig[q] === 'object')
+          .sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
+        const currentQuestIndex = allQuests.indexOf(questId);
+        if (currentQuestIndex !== -1 && currentQuestIndex < allQuests.length - 1) {
+          const nextQuest = allQuests[currentQuestIndex + 1];
+          const nextQuestTasks = Object.keys(questConfig[nextQuest] || {})
+            .filter(t => t !== 'metadata')
+            .sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
+          if (nextQuestTasks.length > 0) {
+            user_data.current = { quest: nextQuest, task: nextQuestTasks[0] };
+            console.log(`🔓 [bypassAllTasks] Manually advanced current to ${nextQuest}.${nextQuestTasks[0]}`);
+          } else {
+            console.log(`🔓 [bypassAllTasks] No tasks in next quest ${nextQuest}, all quests complete`);
+          }
+        } else {
+          console.log(`🔓 [bypassAllTasks] No more quests after ${questId}, all quests complete`);
+        }
+      } catch (navError) {
+        console.warn(`[bypassAllTasks] Error advancing to next quest:`, navError.message);
+      }
+    }
+    
+    // Close all open issues in the repository (only for the completed quest)
     try {
       const issues = await context.octokit.rest.issues.listForRepo({
         owner,
@@ -4151,7 +4186,9 @@ async function bypassAllTasks(user_data, context, db) {
       });
       
       for (const issue of issues.data) {
-        if (issue.title.includes('Task') || issue.title.includes('Quest')) {
+        // Only close issues for the bypassed quest, not the newly created next quest
+        if ((issue.title.includes(`${questId} T`) || issue.title.includes(questId)) && 
+            (issue.title.includes('Task') || issue.title.includes('Quest'))) {
           await context.octokit.rest.issues.update({
             owner,
             repo,
@@ -4165,22 +4202,47 @@ async function bypassAllTasks(user_data, context, db) {
       console.error(`⚠️ [bypassAllTasks] Failed to close issues:`, closeError.message);
     }
     
-    // Update README
+    // Wait for next quest issues to be created before updating README
+    // completeQuest schedules README update after 2s delay, but we'll do it here synchronously
+    await new Promise(resolve => setTimeout(resolve, 2500));
+    
+    // Update README (after next quest issues are created)
     try {
       await updateReadme(owner, repo, context, user_data, db);
+      console.log(`🔓 [bypassAllTasks] README updated after quest completion`);
     } catch (readmeError) {
       console.error(`⚠️ [bypassAllTasks] README update failed:`, readmeError.message);
     }
     
-    return `🔓 **All Tasks in Current Quest Bypassed Successfully!**\n\n` +
-           `✅ **${tasksCount}** tasks bypassed in quest **${questId}** for **${repoName}**\n` +
-           `💰 **Total points awarded:** ${totalPoints}\n` +
-           `⭐ **Total XP awarded:** ${totalXP}\n` +
-           `📊 **Final points:** ${user_data.points}\n` +
-           `📈 **Completion rate:** 100%\n` +
-           `🏷️ **Status:** All tasks in current quest bypassed by class admin\n\n` +
-           `📝 **All issues closed automatically**\n` +
-           `🎉 **Quest ${questId} completed!**`;
+    // Generate next task link
+    let nextTaskLink = `[all issues](https://github.com/${owner}/${repo}/issues)`;
+    try {
+      const allQuests = Object.keys(questConfig).filter(q => q !== 'map_repo_link' && q !== 'metadata');
+      const currentQuestIndex = allQuests.indexOf(questId);
+      if (currentQuestIndex !== -1 && currentQuestIndex < allQuests.length - 1) {
+        // Check if there's a next quest
+        const nextQuest = allQuests[currentQuestIndex + 1];
+        const nextQuestFirstTask = Object.keys(questConfig[nextQuest] || {}).filter(t => t !== 'metadata')[0];
+        if (nextQuestFirstTask && user_data.accepted?.[nextQuest]?.[nextQuestFirstTask]?.issueNum) {
+          const nextQuestTaskIssueNum = user_data.accepted[nextQuest][nextQuestFirstTask].issueNum;
+          nextTaskLink = `[next quest (#${nextQuestTaskIssueNum})](https://github.com/${owner}/${repo}/issues/${nextQuestTaskIssueNum})`;
+        }
+      }
+    } catch (navError) {
+      console.warn(`[bypassAllTasks] Error generating next task link:`, navError.message);
+    }
+    
+    return `✅ **Quest ${questId} Bypassed Successfully!**\n\n` +
+           `🎉 All **${tasksCount} tasks** in quest **${questId}** have been bypassed and marked as complete.\n\n` +
+           `**Points Summary:**\n` +
+           `- 💰 Points awarded: **${totalPoints}**\n` +
+           `- ⭐ XP awarded: **${totalXP}**\n` +
+           `- 📊 Your total points: **${user_data.points}**\n` +
+           `- 📈 Overall completion: **${Math.round(user_data.completion * 100)}%**\n\n` +
+           `**Next Steps:**\n` +
+           `- Continue to ${nextTaskLink}\n` +
+           `- Check your progress in the [README](https://github.com/${owner}/${repo})\n\n` +
+           `🏷️ _Bypassed by class admin_`;
     
   } catch (error) {
     console.error('❌ Error in bypassAllTasks:', error);

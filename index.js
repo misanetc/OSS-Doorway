@@ -229,14 +229,15 @@ export default (app) => {
       } else if (comment.startsWith("/bypass")) {
         // Special handling for bypass - allow only admins
         if (await isClassAdmin(context, owner, user)) {
-          // Check if bypass command has the correct format: /bypass Q1 T1 (case-insensitive) or just /bypass
+          // Check if bypass command has the correct format: /bypass Q1 T1, /bypass Q1 (quest only), or just /bypass (case-insensitive)
           const bypassMatch = comment.trim().match(/^\/bypass\s+(q\d+)\s+(t\d+)$/i);
+          const questBypassMatch = comment.trim().match(/^\/bypass\s+(q\d+)$/i);
           const simpleBypassMatch = comment.trim().match(/^\/bypass$/i);
           
-          if (bypassMatch || simpleBypassMatch) {
+          if (bypassMatch || questBypassMatch || simpleBypassMatch) {
             await parseCommand(context, owner, comment);
           } else {
-            issueComment(context, "❌ Invalid bypass format. Use: `/bypass` (current task) or `/bypass Q1 T1` (specific task)");
+            issueComment(context, "❌ Invalid bypass format. Use: `/bypass` (current task), `/bypass Q1` (entire quest), or `/bypass Q1 T1` (specific task)");
           }
         } else {
           issueComment(context, "Access denied. Only class admins can use bypass commands.");
@@ -859,29 +860,29 @@ async function isClassAdmin(context, org, username) {
       let matchedGroupName = null;
       for (const groupName of possibleGroupNames) {
         console.log(`[isClassAdmin] Looking for group: ${groupName}`);
-        
-        // First try exact match
+      
+      // First try exact match
         group = await groupsCollection.findOne({ groupName: groupName });
-        
-        // If not found, try case-insensitive search
-        if (!group) {
-          group = await groupsCollection.findOne({ 
+      
+      // If not found, try case-insensitive search
+      if (!group) {
+        group = await groupsCollection.findOne({ 
             groupName: { $regex: new RegExp(`^${escapeRegex(groupName)}$`, 'i') }
-          });
-        }
+        });
+      }
+      
+      // If still not found, try searching for variations with spaces instead of hyphens
+      if (!group) {
+        const spaceVariations = generateGroupNameVariations(groupName);
         
-        // If still not found, try searching for variations with spaces instead of hyphens
-        if (!group) {
-          const spaceVariations = generateGroupNameVariations(groupName);
-          
-          for (const variation of spaceVariations) {
-            group = await groupsCollection.findOne({ 
-              groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
-            });
-            if (group) {
-              console.log(`[isClassAdmin] Found group with variation: "${variation}"`);
-              break;
-            }
+        for (const variation of spaceVariations) {
+          group = await groupsCollection.findOne({ 
+            groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
+          });
+          if (group) {
+            console.log(`[isClassAdmin] Found group with variation: "${variation}"`);
+            break;
+          }
           }
         }
         
@@ -979,24 +980,24 @@ async function getClassAdmins(context) {
       
       // Try each possible group name
       for (const groupName of possibleGroupNames) {
-        // Try exact match first
+      // Try exact match first
         group = await groupsCollection.findOne({ groupName: groupName });
-        
-        // Try case-insensitive search
-        if (!group) {
-          group = await groupsCollection.findOne({ 
+      
+      // Try case-insensitive search
+      if (!group) {
+        group = await groupsCollection.findOne({ 
             groupName: { $regex: new RegExp(`^${escapeRegex(groupName)}$`, 'i') }
+        });
+      }
+      
+      // Try space variations
+      if (!group) {
+        const spaceVariations = generateGroupNameVariations(groupName);
+        for (const variation of spaceVariations) {
+          group = await groupsCollection.findOne({ 
+            groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
           });
-        }
-        
-        // Try space variations
-        if (!group) {
-          const spaceVariations = generateGroupNameVariations(groupName);
-          for (const variation of spaceVariations) {
-            group = await groupsCollection.findOne({ 
-              groupName: { $regex: new RegExp(`^${escapeRegex(variation)}$`, 'i') }
-            });
-            if (group) break;
+          if (group) break;
           }
         }
         
@@ -1251,17 +1252,24 @@ async function bypassTask(context, org, argument) {
       }
       console.log(`[BYPASS] Auto-detected current quest: ${questId}, task: ${taskId}`);
     } else {
-      // Parse the quest-task argument (format: "Q1 T1" or "q1 t1" - case-insensitive)
+      // Parse the argument - could be "Q1" (quest only) or "Q1 T1" (specific task)
+      const questOnlyMatch = argument.trim().match(/^(q\d+)$/i);
       const questTaskMatch = argument.trim().match(/^(q\d+)\s+(t\d+)$/i);
-      if (!questTaskMatch) {
-        return "❌ Invalid bypass format. Use: `/bypass` (current task) or `/bypass Q1 T1` (specific task)";
-      }
       
+      if (questOnlyMatch) {
+        // Bypass entire quest
+        questId = questOnlyMatch[1].toUpperCase(); // e.g., "q1" -> "Q1"
+        taskId = null; // No specific task - bypass entire quest
+        console.log(`[BYPASS] Quest-only bypass requested: ${questId}`);
+      } else if (questTaskMatch) {
+        // Bypass specific task
       questId = questTaskMatch[1].toUpperCase(); // e.g., "q1" -> "Q1"
       taskId = questTaskMatch[2].toUpperCase();  // e.g., "t1" -> "T1"
+        console.log(`[BYPASS] Task-specific bypass requested: ${questId} ${taskId}`);
+      } else {
+        return "❌ Invalid bypass format. Use: `/bypass` (current task), `/bypass Q1` (entire quest), or `/bypass Q1 T1` (specific task)";
+      }
     }
-    
-    console.log(`[BYPASS] Admin ${user} initiated bypass for repo: ${repo}, quest: ${questId}, task: ${taskId}`);
     
     // Connect to database
     await connectToDatabase();
@@ -1286,6 +1294,38 @@ async function bypassTask(context, org, argument) {
       }
       return `Error: User ${dbUser} not found in database. Please create user first with /new_user ${dbUser}`;
     }
+    
+    // Handle quest-only bypass
+    if (taskId === null) {
+      // Validate that the specified quest matches the current active one
+      if (!user_document.user_data.current || 
+          user_document.user_data.current.quest !== questId) {
+        try {
+          mongoose.disconnect();
+        } catch (error) {
+          console.log('[BOT] Database already disconnected or connection error:', error.message);
+        }
+        return `❌ Cannot bypass quest ${questId}. You are currently on quest ${user_document.user_data.current?.quest || 'none'}. Only bypass the current active quest.`;
+      }
+      
+      // Set current quest for bypassAllTasks
+      if (!user_document.user_data.current) {
+        user_document.user_data.current = {};
+      }
+      user_document.user_data.current.quest = questId;
+      
+      // Bypass all tasks in the quest
+      const response = await gameFunction.bypassAllTasks(user_document.user_data, context, db);
+      
+      // Update user data
+      await db.updateData(user_document);
+      mongoose.disconnect();
+      
+      return response;
+    }
+    
+    // Handle task-specific bypass (existing logic)
+    console.log(`[BYPASS] Admin ${user} initiated bypass for repo: ${repo}, quest: ${questId}, task: ${taskId}`);
     
     // Validate that the specified quest-task matches the current active one
     if (!user_document.user_data.current || 

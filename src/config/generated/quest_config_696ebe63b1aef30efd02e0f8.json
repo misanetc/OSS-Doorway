@@ -1958,5 +1958,569 @@
         "maxWaitTimeSeconds": 120
       }
     }
+  },
+  "Q7": {
+    "metadata": {
+      "title": "Q7: Set Up Your Open Source Project",
+      "description": "Set Up Your Open Source Project",
+      "prerequisite": "Q6",
+      "type": "custom"
+    },
+    "T1": {
+      "type": "validate-repository",
+      "title": "Your Very Own Open Source Project",
+      "taskTitle": "Your Very Own Open Source Project",
+      "desc": "Your Very Own Open Source Project",
+      "points": 1,
+      "xp": 1,
+      "accept": "You are expected to create an open source project. You can simply imagine something (a product you would implement or that you idealize), describing how it is or how it would be; or you can select any project you have produced in the past (e.g. as an assignment for other course, as a toy project, etc.). By following the information presented on opensource.guide [1, 2], make your project an Open Source project. \n\nYour project needs to be the one that you created under NAU-OSS organization (https://github.com/NAU-OSS). Change the name if you prefer.\n\nYou will be evaluated taking into consideration how adherent your project is with what is presented by the opensource.guide. The content of the pages created will be evaluated as essays.\n\n[1] https://opensource.guide/starting-a-project/\n\n[2] https://opensource.guide/building-community/\n\nYou should have been given access to the organization. Please contact the administrator if this is not the case",
+      "success": "🎖️👏 Repository validated! Your project is set up perfectly in the NAU-OSS organization. \n\nPoints earned: 1\n",
+      "error": "❌ Repository validation failed. Please ensure your repository is in the NAU-OSS organization and try again.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      },
+      "repositoryValidation": {
+        "requireRepositoryExists": true,
+        "ownershipType": "organization",
+        "specificOwner": "NAU-OSS",
+        "checkBotAuthorization": false,
+        "requirePublic": true,
+        "requirePrivate": false,
+        "saveValidatedData": false,
+        "savedDataName": "validatedRepo"
+      }
+    },
+    "T2": {
+      "type": "validate-file-content",
+      "title": "Create License Justification",
+      "taskTitle": "Create License Justification",
+      "desc": "Create License Justification",
+      "points": 1,
+      "xp": 1,
+      "accept": "You will have to decide what license you will apply to the project you just open-sourced. You can follow the simple site https://choosealicense.com/, use Chapter 2 of Fogel's book (https://producingoss.com/en/license-quickstart.html) or take a look at Andrew St. Laurent's book (Understanding Open Source and Free Software Licensing).\n\n**Task:**\nCreate a file called `license.md` in your repository with a full license for your OSS projects.\n\n**Requirements:**\n- File must be named exactly `license.md`\n- Should reference the license type (e.g., MIT, Apache 2.0, GPL, etc.)\n\nOnce created, provide the GitHub file URL.",
+      "success": "✅ Excellent! Your License.md reads great. \n\nPoints earned: {points}\n",
+      "error": "❌ License validation failed. Please ensure the file exists and meets requirements.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "\n  Must contain justification paragraph explaining license choice\n  Must reference the license type or name\n  Must explain reasoning for license selection\n  File must be at least 100 characters long",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "license.md",
+      "fileContentValidation": {
+        "question": "  Must reference the license type or name\n  The file must be a license for an OSS project\nFile must contain the full license text\nbe lenient, short and robust answers are okay",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      }
+    },
+    "T3": {
+      "type": "llm-text-validation",
+      "title": "License Justification ",
+      "taskTitle": "License Justification ",
+      "desc": "License Justification ",
+      "points": 1,
+      "xp": 1,
+      "accept": "Your license is great! Now I am just trying to understand your reasoning.\n\n**Task:**\nIn a comment below, provide a paragraph that justifies why you chose your specific license over other options.\n\n**What to include:**\n- Reference the license type you chose (e.g., MIT, Apache 2.0, GPL, BSD, etc.)\n- Explain why you chose this license specifically\n- Discuss why this license fits your project better than alternatives\n- Consider factors like: compatibility, copyleft vs permissive, patent protection, commercial use, etc.\n\nYou can reference:\n- https://choosealicense.com/\n- Chapter 2 of Fogel's book: https://producingoss.com/en/license-quickstart.html\n- Understanding Open Source and Free Software Licensing by Andrew St. Laurent\n\nNo need to create a file for this, just type your justification directly.",
+      "success": "✅ License justification validated! Your reasoning is well-documented.\n\nPoints earned: 1",
+      "error": "❌ License justification validation failed. Please ensure your justification:\n- References the license type or name\n- Explains the reasoning for your license selection\n- Provides a clear justification paragraph",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "  Must contain justification paragraph explaining license choice\n  Must reference the license type or name (e.g., MIT, Apache 2.0, GPL, BSD, etc.)\n  Must explain reasoning for license selection\n  Must provide clear justification for why this specific license was chosen\nbe lenient, short and robust answers are okay",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "",
+      "fileContentValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      }
+    },
+    "T4": {
+      "type": "validate-file-content",
+      "title": "Create Comprehensive README",
+      "taskTitle": "Create Comprehensive README",
+      "desc": "Create Comprehensive README",
+      "points": 1,
+      "xp": 1,
+      "accept": "By following the information presented on opensource.guide (https://opensource.guide/starting-a-project/), create a good README page, providing meaningful and complete documentation.\n\n**Task:**\nCreate or update a `README.md` file in your repository with comprehensive project documentation.\n\n**Requirements (based on opensource.guide):**\n- Project name and description\n- Installation instructions\n- Usage examples\n- Project status and roadmap (if applicable)\n- Contact information or links to community channels\n\nYou will be evaluated taking into consideration how adherent your project is with what is presented by opensource.guide. The content will be evaluated as an essay.\n\nOnce created, provide the GitHub file URL.",
+      "success": "⭐⭐⭐⭐⭐\n\n**Five stars!!**\n\nREADME created! Your documentation follows opensource.guide best practices. \n\nPoints earned: 1",
+      "error": "❌ README validation failed. Please ensure your README includes all required sections as outlined in opensource.guide.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "README.md",
+      "fileContentValidation": {
+        "question": "  Must contain project name or title\n  Must contain project description\n  Must contain installation instructions or setup guide\n  Must contain usage examples or how to use\n  Must contain meaningful documentation content\nbe lenient, short and robust answers are okay",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      }
+    },
+    "T5": {
+      "type": "validate-file-content",
+      "title": "Contributing Guidelines",
+      "taskTitle": "Contributing Guidelines",
+      "desc": "Contributing Guidelines",
+      "points": 1,
+      "xp": 1,
+      "accept": "By following the information presented on opensource.guide (https://opensource.guide/building-community/), create contributing guidelines for your project.\n\n**Task:**\nCreate a `CONTRIBUTING.md` file in your repository with guidelines for contributors.\n\n**Requirements (based on opensource.guide):**\n- How to contribute (pull requests, issues, etc.)\n- Code style or formatting guidelines\n- Testing requirements\n- Documentation standards\n- How to report bugs\n- How to propose new features\n- Community guidelines and expectations\n\nOnce created, provide the GitHub file URL.",
+      "success": "🥳🥳\n\n✅ Contributing guidelines created! Your project is ready to welcome contributors. \n\nYou've earned 1 point",
+      "error": "😬❌ Contributing guidelines validation failed. Please ensure your CONTRIBUTING.md includes all required sections.\n",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "CONTRIBUTING.md",
+      "fileContentValidation": {
+        "question": "be lenient, short and robust answers are okay\n  Must contain how to contribute or contribution process\n  Must contain information about pull requests or code submission\n  Must contain information about reporting bugs or issues\n  Must contain code style or formatting guidelines\n\n  Must contain meaningful contribution guidelines",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      }
+    },
+    "T6": {
+      "type": "validate-file-content",
+      "title": " Create Code of Conduct",
+      "taskTitle": " Create Code of Conduct",
+      "desc": " Create Code of Conduct",
+      "points": 1,
+      "xp": 1,
+      "accept": "By following the information presented on opensource.guide (https://opensource.guide/building-community/), create a code of conduct for your project.\n\n**Task:**\nCreate a `CODE_OF_CONDUCT.md` file in your repository that establishes community standards.\n\n**Requirements (based on opensource.guide):**\n- Expected behavior for community members\n- Unacceptable behavior examples\n- How to report violations\n- Enforcement guidelines\n- Community values and principles\n\nYou can use templates from Contributor Covenant (https://www.contributor-covenant.org/) or create your own based on opensource.guide recommendations.\n\nOnce created, provide the GitHub file URL.",
+      "success": "💯🏆 Code of conduct created! Your project has clear community standards.\n\nPoints earned: 1",
+      "error": "🧐 Code of conduct validation failed. Please ensure your CODE_OF_CONDUCT.md includes all required sections.",
+      "answer": "",
+      "correctAnswer": "",
+      "question": "",
+      "options": [
+        {
+          "label": "A",
+          "value": ""
+        },
+        {
+          "label": "B",
+          "value": ""
+        }
+      ],
+      "repository": "",
+      "ossRepository": "",
+      "issueNumber": "",
+      "apiEndpoint": "",
+      "responsePath": "",
+      "expectedAnswerType": "Number",
+      "enableTolerance": false,
+      "toleranceRange": 10,
+      "saveValidatedData": false,
+      "savedDataName": "",
+      "questions": [],
+      "hints": [],
+      "detailedHints": [],
+      "llmTextValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "imageValidation": {
+        "question": "",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": false
+      },
+      "questNotes": "",
+      "answerType": "",
+      "repositoryToBeStored": "",
+      "requireOwnership": true,
+      "allowForkOfFork": true,
+      "storeForkUrl": true,
+      "expectedFileName": "",
+      "expectedFileType": "",
+      "targetRepository": "",
+      "targetBranch": "main",
+      "sourceRepository": "",
+      "requireOpenState": true,
+      "requireRecentPush": false,
+      "recentPushWindowHours": 24,
+      "expectedFilePath": "CODE_OF_CONDUCT.md",
+      "fileContentValidation": {
+        "question": "be lenient, short and robust answers are okay\n  Must contain expected behavior or community standards\n  Must contain information about unacceptable behavior\n  Must contain how to report violations or contact information\n  Must contain enforcement or consequences information\n  Must contain meaningful code of conduct content",
+        "validationParameters": [],
+        "temperature": 0.1,
+        "enableDetailedFeedback": true
+      },
+      "iterativeCodeReview": {
+        "reviewPrompt": "",
+        "reviewCriteria": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true
+      },
+      "botCodeReview": {
+        "acceptMessage": "",
+        "originalCode": "",
+        "codeLanguage": "cpp",
+        "requirements": "",
+        "knownIssues": [],
+        "maxIterations": 5,
+        "temperature": 0.3,
+        "enableDetailedFeedback": true,
+        "awardPointsOnFailure": false,
+        "createPR": false,
+        "validateOnApproval": true,
+        "fileName": "code.cpp"
+      }
+    }
   }
 }

@@ -1,4 +1,4 @@
-import fs from "fs";
+ import fs from "fs";
 import { completeTask, getQuestConfigForUser } from "../gamification.js";
 import { getQuestConfig, getGroupQuestConfig } from "../config/questConfigGenerator.js";
 import { utils } from "../taskUtils.js";
